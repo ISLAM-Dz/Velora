@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — Contact &amp; Private Concierge</title>
+  <meta name="description" content="Contact the VELORA private concierge for stays, dining, wellness and private experiences.">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <a href="#top" class="skip-link">Skip to content</a>
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- SHARED NAVIGATION (Internal Page Warm Ivory State) -->
+    <header id="site-header" class="sticky top-0 left-0 right-0 z-50 bg-surface text-on-surface border-b border-outline-variant transition-colors duration-nav-scroll ease-nav-scroll">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase font-normal text-on-surface whitespace-nowrap">
+          VELORA
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="hotel.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">The Hotel</a>
+          <a href="stay.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Stay</a>
+          <a href="experiences.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Experiences</a>
+          <a href="dining.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Dining</a>
+          <a href="wellness.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Wellness</a>
+          <a href="gallery.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Gallery</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="booking-availability.html" class="hidden sm:inline-flex items-center justify-center bg-primary text-on-primary px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal whitespace-nowrap">
+            Book Your Stay
+          </a>
+
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xs border border-outline-variant text-on-surface transition-colors duration-link-hover hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-md">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between p-6">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-on-surface">VELORA</a>
+        <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 border border-outline-variant text-on-surface rounded-xs">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-lg my-auto py-8">
+        <a href="hotel.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">The Hotel</a>
+        <a href="stay.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Stay</a>
+        <a href="experiences.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Experiences</a>
+        <a href="dining.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Dining</a>
+        <a href="wellness.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Wellness</a>
+        <a href="gallery.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Gallery</a>
+      </nav>
+      <div class="flex flex-col gap-gutter-md pt-4 border-t border-outline-variant">
+        <a href="booking-availability.html" class="mobile-nav-link inline-flex items-center justify-center bg-primary text-on-primary px-6 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest">Book Your Stay</a>
+      </div>
+    </div>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO -->
+      <section class="relative min-h-[480px] lg:min-h-[600px] flex items-end pb-14 lg:pb-20 pt-24 bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/reception-lounge-xl.webp" srcset="assets/img/reception-lounge-sm.webp 480w, assets/img/reception-lounge-md.webp 1000w, assets/img/reception-lounge-xl.webp 2000w" sizes="100vw" width="2000" height="1125" alt="Quiet limestone reception and hospitality lounge at VELORA in warm Mediterranean daylight" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" fetchpriority="high">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-[1360px] w-full mx-auto px-6 lg:px-12">
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <span class="font-body text-label-lg uppercase tracking-widest text-white">
+              We Are Here For You
+            </span>
+            <h1 class="font-display text-display-xl-mobile md:text-display-xl text-white text-balance font-normal">
+              Every detail begins with a <em class="italic font-light">conversation.</em>
+            </h1>
+            <p class="font-body text-body-lg text-white max-w-prose text-pretty">
+              Whether you are planning a stay, arranging an experience, or simply curious about VELORA, our concierge is here to help.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. CONTACT OPTIONS -->
+      <section aria-label="Direct contact channels" class="py-10 lg:py-14 bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <div class="bg-surface border border-outline-variant rounded-xs p-6 lg:p-8 flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm uppercase tracking-widest text-primary">General Enquiries</span>
+              <a href="mailto:concierge@velorasanctuary.com" class="font-body text-body-lg font-medium text-on-surface hover:text-primary transition-colors duration-link-hover">
+                concierge@velorasanctuary.com
+              </a>
+              <span class="font-body text-body-md text-on-surface-variant pt-1">Illustrative project email address</span>
+            </div>
+
+            <div class="bg-surface border border-outline-variant rounded-xs p-6 lg:p-8 flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm uppercase tracking-widest text-primary">Telephone</span>
+              <a href="tel:+34900000000" class="font-display text-headline-md text-on-surface hover:text-primary transition-colors duration-link-hover tabular-nums">
+                +34 900 000 000
+              </a>
+              <span class="font-body text-body-md text-on-surface-variant pt-1">Illustrative project telephone</span>
+            </div>
+
+            <div class="bg-surface border border-outline-variant rounded-xs p-6 lg:p-8 flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm uppercase tracking-widest text-primary">Private Concierge</span>
+              <p class="font-display text-headline-md text-on-surface">
+                Dedicated Desk
+              </p>
+              <span class="font-body text-body-md text-on-surface-variant pt-1">For accommodation enquiries and curated experiences.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. CONTACT FORM -->
+      <section id="contact-form-section" aria-labelledby="form-heading" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-start">
+
+            <!-- Left Editorial Intro -->
+            <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary">Write To Us</span>
+              <h2 id="form-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Share your plans with our desk.
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+                Select the nature of your enquiry and let us know how we may prepare for your arrival at VELORA.
+              </p>
+              <div class="bg-surface-container-low border border-outline-variant rounded-xs p-5 mt-2">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary block mb-1">Demonstration Form</span>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  This prototype validates and records your enquiry locally for demonstration; no external message is dispatched.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Form -->
+            <div class="lg:col-span-8 bg-surface-container-low border border-outline-variant rounded-xs p-6 sm:p-8 lg:p-10">
+              <form id="contact-form" novalidate class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+
+                <!-- Feedback Banners -->
+                <div id="contact-error-banner" hidden role="alert" class="sm:col-span-2 bg-surface border border-error rounded-xs px-5 py-4 flex items-center gap-gutter-sm text-error">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">error</span>
+                  <span class="font-body text-body-md">Please complete all required fields with a valid email address.</span>
+                </div>
+
+                <div id="contact-success-banner" hidden role="status" class="sm:col-span-2 bg-surface border border-primary rounded-xs px-5 py-4 flex items-start gap-gutter-md">
+                  <span class="material-symbols-outlined text-title-md text-primary shrink-0 mt-0.5" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p class="font-body text-body-md font-medium text-on-surface">Your enquiry has been received by our concierge preview.</p>
+                    <p id="contact-success-detail" class="font-body text-body-md text-on-surface-variant mt-0.5"></p>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="contact-name" class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">
+                    Full Name <span class="text-error">*</span>
+                  </label>
+                  <input id="contact-name" type="text" required autocomplete="name" placeholder="e.g. Elena Moretti" class="bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-0">
+                  <span id="err-contact-name" hidden class="font-body text-label-sm text-error">Please enter your full name.</span>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="contact-email" class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">
+                    Email Address <span class="text-error">*</span>
+                  </label>
+                  <input id="contact-email" type="email" required autocomplete="email" placeholder="name@domain.com" class="bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-0">
+                  <span id="err-contact-email" hidden class="font-body text-label-sm text-error">Please enter a valid email address.</span>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="contact-phone" class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">
+                    Phone Number (Optional)
+                  </label>
+                  <input id="contact-phone" type="tel" autocomplete="tel" placeholder="+34 600 000 000" class="bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline tabular-nums focus:border-primary focus:ring-0">
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="contact-category" class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">
+                    Enquiry Category <span class="text-error">*</span>
+                  </label>
+                  <select id="contact-category" required class="bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-0">
+                    <option value>Select a category</option>
+                    <option value="Accommodation">Accommodation</option>
+                    <option value="Reservations">Reservations</option>
+                    <option value="Dining at Olea">Dining at Olea</option>
+                    <option value="Wellness &amp; Spa">Wellness &amp; Spa</option>
+                    <option value="Private Experiences">Private Experiences</option>
+                    <option value="General Enquiry">General Enquiry</option>
+                  </select>
+                  <span id="err-contact-category" hidden class="font-body text-label-sm text-error">Please select an enquiry category.</span>
+                </div>
+
+                <div class="sm:col-span-2 flex flex-col gap-1.5">
+                  <label for="contact-subject" class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">
+                    Subject <span class="text-error">*</span>
+                  </label>
+                  <input id="contact-subject" type="text" required placeholder="e.g. Autumn stay dates or private boat charter" class="bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-0">
+                  <span id="err-contact-subject" hidden class="font-body text-label-sm text-error">Please enter a subject.</span>
+                </div>
+
+                <div class="sm:col-span-2 flex flex-col gap-1.5">
+                  <label for="contact-message" class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">
+                    Message <span class="text-error">*</span>
+                  </label>
+                  <textarea id="contact-message" rows="5" required placeholder="Share your preferred dates, residence interests, dining requests, or questions..." class="bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-0"></textarea>
+                  <span id="err-contact-message" hidden class="font-body text-label-sm text-error">Please enter your message.</span>
+                </div>
+
+                <div class="sm:col-span-2 flex items-center justify-end pt-2">
+                  <button type="submit" class="inline-flex items-center justify-center bg-primary text-on-primary px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-charcoal transition-colors duration-link-hover whitespace-nowrap">
+                    Send Enquiry
+                  </button>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. PRIVATE CONCIERGE FEATURE -->
+      <section aria-labelledby="concierge-feature-heading" class="py-section-sm lg:py-section-xl bg-primary text-on-primary">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-6">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-charcoal group">
+                <img src="assets/img/pergola-lounge-olive-xl.webp" srcset="assets/img/pergola-lounge-olive-sm.webp 480w, assets/img/pergola-lounge-olive-md.webp 1000w, assets/img/pergola-lounge-olive-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Sunlit private lounge with linen seating and limestone walls at VELORA" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-body text-label-lg uppercase tracking-widest text-mediterranean-sand">
+                The VELORA Concierge
+              </span>
+              <h2 id="concierge-feature-heading" class="font-display text-display-lg-mobile md:text-display-lg text-warm-ivory text-balance">
+                Consider every detail taken care of.
+              </h2>
+              <p class="font-body text-body-lg text-warm-ivory/90 max-w-prose text-pretty">
+                From selecting the ideal sea-facing suite to reserving sunset tables at OLEA, arranging private wooden boat excursions along hidden coves, or tailoring spa rituals in advance of your arrival, our concierge team shapes each stay around your rhythm.
+              </p>
+              <div class="pt-gutter-sm">
+                <button id="concierge-cta-btn" type="button" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-mediterranean-sand transition-colors duration-link-hover">
+                  Contact Our Concierge
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. LOCATION INFORMATION -->
+      <section aria-labelledby="location-heading" class="py-section-sm lg:py-section-xl bg-surface-container border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="bg-surface border border-outline-variant rounded-xs p-6 sm:p-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+              <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <span class="font-body text-label-lg uppercase tracking-widest text-primary">Location &amp; Setting</span>
+                <h2 id="location-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                  VELORA Sanctuary
+                </h2>
+                <p class="font-body text-label-lg uppercase tracking-widest text-on-surface-variant">
+                  Mediterranean Coast
+                </p>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Set privately on a limestone headland surrounded by terraced olive groves and sheltered coves. As a fictional sanctuary, no physical street address or geographic coordinates are listed.
+                </p>
+                <div class="pt-2">
+                  <a href="destination.html" class="font-body text-label-lg uppercase tracking-widest text-primary hover:text-charcoal underline underline-offset-4 transition-colors duration-link-hover">
+                    Explore The Destination
+                  </a>
+                </div>
+              </div>
+
+              <!-- Architectural Conceptual Map Illustration -->
+              <div class="lg:col-span-7 relative min-h-[320px] bg-surface-container-low border border-outline-variant rounded-xs overflow-hidden flex items-center justify-center p-6">
+                <div class="absolute inset-0 opacity-30" style="background-image: linear-gradient(to right, #CBC6BC 1px, transparent 1px), linear-gradient(to bottom, #CBC6BC 1px, transparent 1px); background-size: 36px 36px;"></div>
+
+                <div class="relative z-10 w-64 h-64 sm:w-72 sm:h-72 rounded-full border border-outline flex items-center justify-center">
+                  <div class="w-40 h-40 sm:w-44 sm:h-44 rounded-full border border-outline-variant flex items-center justify-center">
+                    <div class="bg-primary text-on-primary px-5 py-3 rounded-xs text-center">
+                      <span class="font-display text-title-lg tracking-widest uppercase block">VELORA Sanctuary</span>
+                      <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Mediterranean Coast</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FINAL SECTION -->
+      <section class="relative min-h-[460px] lg:min-h-[540px] flex items-center justify-center text-center bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/private-sea-terrace-chairs-xl.webp" srcset="assets/img/private-sea-terrace-chairs-sm.webp 480w, assets/img/private-sea-terrace-chairs-md.webp 1000w, assets/img/private-sea-terrace-chairs-xl.webp 2000w" sizes="100vw" width="2000" height="1500" alt="Calm sea-view limestone terrace at VELORA overlooking the Mediterranean" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-2xl mx-auto px-6 flex flex-col items-center gap-gutter-lg">
+          <span class="font-body text-label-lg uppercase tracking-widest text-white">Your Arrival</span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-white text-balance">
+            We look forward to welcoming you.
+          </h2>
+          <a href="stay.html" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-10 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-mediterranean-sand">
+            Explore Your Stay
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-charcoal text-warm-ivory border-t border-warm-ivory/10">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-warm-ivory/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-warm-ivory">VELORA</a>
+            <p class="font-body text-body-md text-mediterranean-sand max-w-sm text-pretty">A five-star Mediterranean sanctuary devoted to architectural calm, coastal gastronomy, and unhurried hospitality.</p>
+            <div class="flex flex-col gap-1 font-body text-body-md text-warm-ivory/80 pt-2">
+              <span>Mediterranean Coast · Fictional Sanctuary</span>
+              <span>concierge@velorasanctuary.com</span>
+              <span class="tabular-nums">+34 900 000 000</span>
+            </div>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">The Hotel</span>
+            <a href="hotel.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Our Story</a>
+            <a href="dining.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Dining</a>
+            <a href="wellness.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Wellness &amp; Spa</a>
+            <a href="gallery.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Gallery</a>
+            <a href="destination.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Destination</a>
+            <a href="contact.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Private Concierge</a>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">Stay</span>
+            <a href="deluxe-sea-view.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Deluxe Sea View</a>
+            <a href="mediterranean-suite.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Mediterranean Suite</a>
+            <a href="signature-villa.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Signature Villa</a>
+            <a href="experiences.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Experiences</a>
+          </div>
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Seasonal Notes</span>
+            <p class="font-body text-body-md text-warm-ivory/80">Receive quiet dispatches on seasonal openings, culinary residencies, and coastal retreats.</p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+              <input type="email" required placeholder="Your email address" aria-label="Email address for newsletter" class="flex-1 bg-warm-ivory/10 border border-warm-ivory/25 rounded-xs px-4 py-3 font-body text-body-md text-warm-ivory placeholder:text-mediterranean-sand/70 focus:border-mediterranean-sand focus:ring-0">
+              <button type="submit" class="bg-warm-ivory text-charcoal px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-mediterranean-sand transition-colors duration-link-hover whitespace-nowrap">Subscribe</button>
+            </form>
+            <p id="newsletter-feedback" hidden class="font-body text-body-md text-mediterranean-sand">Thank you. You are on the VELORA seasonal list.</p>
+          </div>
+        </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-body text-body-md text-warm-ivory/70">
+          <span>© 2026 VELORA Sanctuary. All rights reserved.</span>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#" data-demo-link="Instagram" class="hover:text-warm-ivory">Instagram</a>
+            <a href="#" data-demo-link="Pinterest" class="hover:text-warm-ivory">Pinterest</a>
+            <a href="#" data-demo-link="Privacy Policy" class="hover:text-warm-ivory">Privacy Policy</a>
+            <a href="#" data-demo-link="Terms &amp; Conditions" class="hover:text-warm-ivory">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  
+
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body></html>

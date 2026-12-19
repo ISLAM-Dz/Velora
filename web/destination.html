@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — The Destination</title>
+  <meta name="description" content="The VELORA destination: coves, terraced olive groves, village harbours and artisans on the Mediterranean coast.">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <a href="#top" class="skip-link">Skip to content</a>
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- SHARED NAVIGATION (Internal Page Warm Ivory State) -->
+    <header id="site-header" class="sticky top-0 left-0 right-0 z-50 bg-surface text-on-surface border-b border-outline-variant transition-colors duration-nav-scroll ease-nav-scroll">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase font-normal text-on-surface whitespace-nowrap">
+          VELORA
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="hotel.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">The Hotel</a>
+          <a href="stay.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Stay</a>
+          <a href="experiences.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Experiences</a>
+          <a href="dining.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Dining</a>
+          <a href="wellness.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Wellness</a>
+          <a href="gallery.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Gallery</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="booking-availability.html" class="hidden sm:inline-flex items-center justify-center bg-primary text-on-primary px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal whitespace-nowrap">
+            Book Your Stay
+          </a>
+
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xs border border-outline-variant text-on-surface transition-colors duration-link-hover hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-md">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between p-6">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-on-surface">VELORA</a>
+        <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 border border-outline-variant text-on-surface rounded-xs">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-lg my-auto py-8">
+        <a href="hotel.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">The Hotel</a>
+        <a href="stay.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Stay</a>
+        <a href="experiences.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Experiences</a>
+        <a href="dining.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Dining</a>
+        <a href="wellness.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Wellness</a>
+        <a href="gallery.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Gallery</a>
+      </nav>
+      <div class="flex flex-col gap-gutter-md pt-4 border-t border-outline-variant">
+        <a href="booking-availability.html" class="mobile-nav-link inline-flex items-center justify-center bg-primary text-on-primary px-6 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest">Book Your Stay</a>
+      </div>
+    </div>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO -->
+      <section class="relative min-h-[540px] lg:min-h-[680px] flex items-end pb-14 lg:pb-20 pt-24 bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/coast-aerial-turquoise-bays-xl.webp" srcset="assets/img/coast-aerial-turquoise-bays-sm.webp 480w, assets/img/coast-aerial-turquoise-bays-md.webp 1000w, assets/img/coast-aerial-turquoise-bays-xl.webp 2000w" sizes="100vw" width="2000" height="1125" alt="Panoramic Mediterranean coastline with limestone cliffs, pine-covered headlands, and turquoise bays" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" fetchpriority="high">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-[1360px] w-full mx-auto px-6 lg:px-12">
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <span class="font-body text-label-lg uppercase tracking-widest text-white">
+              The Mediterranean, Discovered
+            </span>
+            <h1 class="font-display text-display-xl-mobile md:text-display-xl text-white text-balance font-normal">
+              Some places <em class="italic font-light">stay with you.</em>
+            </h1>
+            <p class="font-body text-body-lg text-white max-w-prose text-pretty">
+              Hidden coves, timeless villages, and unforgettable moments along the Mediterranean coast.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. DISCOVER THE SURROUNDINGS -->
+      <section aria-labelledby="surroundings-heading" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md order-2 lg:order-1">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary">The Surroundings</span>
+              <h2 id="surroundings-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Where terraced olive groves meet an unhurried sea.
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                Beyond VELORA&#39;s limestone walls stretches a coastline shaped by centuries of quiet living: ancient olive terraces, dry-stone trails scented with wild rosemary, whitewashed harbor villages, and secluded coves accessible only by foot or water.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+                Every direction from the headland reveals a slower, deeply tactile Mediterranean—defined by local craft, seasonal harvests, and luminous coastal light.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 order-1 lg:order-2">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] lg:aspect-[3/4] max-h-[680px] w-full bg-surface-container group">
+                <img src="assets/img/terraced-olive-garden-xl.webp" srcset="assets/img/terraced-olive-garden-sm.webp 480w, assets/img/terraced-olive-garden-md.webp 1000w, assets/img/terraced-olive-garden-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Sunlit terraced Mediterranean olive groves cascading toward a distant coastal village and sea" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. CURATED DISCOVERIES -->
+      <!-- 2A. Hidden Coves -->
+      <section aria-labelledby="disc-coves" class="py-section-sm lg:py-section-xl bg-surface-container-low border-t border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-7">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container group">
+                <img src="assets/img/secluded-turquoise-cove-xl.webp" srcset="assets/img/secluded-turquoise-cove-sm.webp 480w, assets/img/secluded-turquoise-cove-md.webp 1000w, assets/img/secluded-turquoise-cove-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Secluded Mediterranean limestone cove with crystal-clear turquoise water" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span class="font-body text-label-sm uppercase tracking-widest text-secondary">01 · Nature &amp; Sea</span>
+              <h2 id="disc-coves" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">Hidden Coves</h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                Follow coastal footpaths or glide by wooden boat to limestone inlets where crystal-clear water reveals smooth pale stone below—quiet swimming spots untouched by crowds.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2B. Coastal Villages -->
+      <section aria-labelledby="disc-villages" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md order-2 lg:order-1">
+              <span class="font-body text-label-sm uppercase tracking-widest text-primary">02 · Local Atmosphere</span>
+              <h2 id="disc-villages" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">Coastal Villages</h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                Narrow stone alleys open onto sunlit harbors where fishing boats moor beside morning cafés, shaded market squares, and whitewashed facades warmed by centuries of sea salt.
+              </p>
+            </div>
+            <div class="lg:col-span-7 order-1 lg:order-2">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container group">
+                <img src="assets/img/village-lane-bougainvillea-xl.webp" srcset="assets/img/village-lane-bougainvillea-sm.webp 480w, assets/img/village-lane-bougainvillea-md.webp 1000w, assets/img/village-lane-bougainvillea-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Whitewashed Mediterranean coastal village alley opening onto a sunlit harbor with wooden boats" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2C. Flavours of the Coast -->
+      <section aria-labelledby="disc-flavours" class="py-section-sm lg:py-section-xl bg-surface-container-low border-y border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-6">
+              <div class="overflow-hidden rounded-xs aspect-[3/4] max-h-[640px] w-full bg-surface-container group">
+                <img src="assets/img/market-table-figs-xl.webp" srcset="assets/img/market-table-figs-sm.webp 480w, assets/img/market-table-figs-md.webp 1000w, assets/img/market-table-figs-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Mediterranean coastal market table with fresh figs, olive oil, lemons, and woven baskets" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-body text-label-sm uppercase tracking-widest text-primary">03 · Culinary Culture</span>
+              <h2 id="disc-flavours" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">Flavours of the Coast</h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                Discover hillside vineyards cooled by evening sea breezes, family-pressed olive oils, sun-ripened figs, and a coastal culinary heritage rooted in simplicity and regional harvest.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2D. Artisans & Heritage -->
+      <section aria-labelledby="disc-artisans" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md order-2 lg:order-1">
+              <span class="font-body text-label-sm uppercase tracking-widest text-primary">04 · Craft &amp; Tradition</span>
+              <h2 id="disc-artisans" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">Artisans &amp; Heritage</h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                Step inside quiet ceramic workshops and weaving studios in the coastal hills, where regional clay, natural pigments, and timber craft continue practices passed down through generations.
+              </p>
+            </div>
+            <div class="lg:col-span-7 order-1 lg:order-2">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container group">
+                <img src="assets/img/potter-workshop-xl.webp" srcset="assets/img/potter-workshop-sm.webp 480w, assets/img/potter-workshop-md.webp 1000w, assets/img/potter-workshop-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Traditional Mediterranean ceramicist workshop with hand-thrown terracotta and glazed stoneware" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. A DAY IN THE MEDITERRANEAN (ILLUSTRATIVE ITINERARY) -->
+      <section aria-labelledby="itinerary-heading" class="py-section-sm lg:py-section-xl bg-primary text-on-primary">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12">
+            <div class="max-w-xl">
+              <span class="font-body text-label-lg uppercase tracking-widest text-mediterranean-sand block mb-2">Illustrative Itinerary</span>
+              <h2 id="itinerary-heading" class="font-display text-display-lg-mobile md:text-display-lg text-warm-ivory text-balance">
+                A day in the Mediterranean.
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-mediterranean-sand max-w-sm">
+              An illustrative rhythm of coastal discovery—shaped around your own pace.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl border-t border-warm-ivory/20 pt-10">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Morning</span>
+              <h3 class="font-headline text-headline-md text-warm-ivory">Coastal Walk &amp; Breakfast</h3>
+              <p class="font-body text-body-md text-warm-ivory/85 text-pretty">
+                A peaceful walk along rosemary-lined cliff paths followed by figs, warm bread, and espresso overlooking the sea.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Midday</span>
+              <h3 class="font-headline text-headline-md text-warm-ivory">Harbor Village &amp; Cuisine</h3>
+              <p class="font-body text-body-md text-warm-ivory/85 text-pretty">
+                Wander through a whitewashed coastal village, browse morning market stalls, and linger over simple regional plates by the harbor.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Afternoon</span>
+              <h3 class="font-headline text-headline-md text-warm-ivory">Artisans or Hidden Coves</h3>
+              <p class="font-body text-body-md text-warm-ivory/85 text-pretty">
+                Visit a hillside ceramic studio or descend into a quiet limestone cove for an unhurried afternoon swim.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Sunset</span>
+              <h3 class="font-headline text-headline-md text-warm-ivory">Private Boat &amp; Sea Views</h3>
+              <p class="font-body text-body-md text-warm-ivory/85 text-pretty">
+                Glide along the headland by wooden boat as golden light settles across the water and lantern light returns to VELORA.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. DESTINATION MAP (CONCEPTUAL ILLUSTRATIVE MAP) -->
+      <section aria-labelledby="map-heading" class="py-section-sm lg:py-section-xl bg-surface-container border-y border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-10">
+            <div>
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">Conceptual Setting</span>
+              <h2 id="map-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">
+                At the center of the coast.
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-sm text-balance">
+              Artistic illustrative map of VELORA&#39;s fictional Mediterranean headland and surrounding discovery areas.
+            </p>
+          </div>
+
+          <div class="bg-surface border border-outline-variant rounded-xs p-6 sm:p-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+              <!-- Artistic Architectural Map Canvas -->
+              <div class="lg:col-span-7 relative min-h-[340px] bg-surface-container-low border border-outline-variant rounded-xs overflow-hidden flex items-center justify-center p-6">
+                <div class="absolute inset-0 opacity-30" style="background-image: linear-gradient(to right, #CBC6BC 1px, transparent 1px), linear-gradient(to bottom, #CBC6BC 1px, transparent 1px); background-size: 36px 36px;"></div>
+
+                <!-- Conceptual Rings -->
+                <div class="relative z-10 w-64 h-64 sm:w-80 sm:h-80 rounded-full border border-outline flex items-center justify-center">
+                  <div class="w-40 h-40 sm:w-48 sm:h-48 rounded-full border border-outline-variant flex items-center justify-center">
+                    <div class="bg-primary text-on-primary px-5 py-3 rounded-xs text-center">
+                      <span class="font-display text-title-lg tracking-widest uppercase block">VELORA</span>
+                      <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Headland Sanctuary</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Conceptual Discovery Legend -->
+              <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary">Nearby Discovery Categories</span>
+                <div class="divide-y divide-outline-variant border-y border-outline-variant">
+                  <div class="py-3.5 flex items-center justify-between gap-gutter-sm">
+                    <span class="font-headline text-title-lg text-on-surface">Hidden Coves</span>
+                    <span class="font-body text-body-md text-on-surface-variant">Below the headland</span>
+                  </div>
+                  <div class="py-3.5 flex items-center justify-between gap-gutter-sm">
+                    <span class="font-headline text-title-lg text-on-surface">Coastal Villages</span>
+                    <span class="font-body text-body-md text-on-surface-variant">Along the harbor bay</span>
+                  </div>
+                  <div class="py-3.5 flex items-center justify-between gap-gutter-sm">
+                    <span class="font-headline text-title-lg text-on-surface">Coastal Vineyards</span>
+                    <span class="font-body text-body-md text-on-surface-variant">Inland olive hills</span>
+                  </div>
+                  <div class="py-3.5 flex items-center justify-between gap-gutter-sm">
+                    <span class="font-headline text-title-lg text-on-surface">Artisan Studios</span>
+                    <span class="font-body text-body-md text-on-surface-variant">Hillside workshops</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PRIVATE DISCOVERIES -->
+      <section aria-labelledby="private-disc-heading" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-7">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container group">
+                <img src="assets/img/boat-golden-hour-headland-xl.webp" srcset="assets/img/boat-golden-hour-headland-sm.webp 480w, assets/img/boat-golden-hour-headland-md.webp 1000w, assets/img/boat-golden-hour-headland-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1125" alt="Classic wooden Mediterranean boat gliding toward a quiet limestone headland at golden hour" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary">Private Discoveries</span>
+              <h2 id="private-disc-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Curated by our concierge, shaped around you.
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                Whether setting out at dawn on a wooden boat or spending a quiet afternoon with a local potter, every excursion is arranged privately in conversation with our concierge team.
+              </p>
+              <div class="pt-gutter-sm">
+                <a href="experiences.html" class="inline-flex items-center justify-center bg-primary text-on-primary px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal">
+                  Discover Our Experiences
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FINAL SECTION -->
+      <section class="relative min-h-[480px] lg:min-h-[580px] flex items-center justify-center text-center bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/coastal-sunset-headland-xl.webp" srcset="assets/img/coastal-sunset-headland-sm.webp 480w, assets/img/coastal-sunset-headland-md.webp 1000w, assets/img/coastal-sunset-headland-xl.webp 2000w" sizes="100vw" width="2000" height="1125" alt="Mediterranean coastal sunset over calm deep blue sea and headland silhouettes" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-2xl mx-auto px-6 flex flex-col items-center gap-gutter-lg">
+          <span class="font-body text-label-lg uppercase tracking-widest text-white">The Mediterranean Coast</span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-white text-balance">
+            Let the Mediterranean become your story.
+          </h2>
+          <a href="booking-availability.html" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-10 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-mediterranean-sand">
+            Plan Your Stay
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-charcoal text-warm-ivory border-t border-warm-ivory/10">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-warm-ivory/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-warm-ivory">VELORA</a>
+            <p class="font-body text-body-md text-mediterranean-sand max-w-sm text-pretty">A five-star Mediterranean sanctuary devoted to architectural calm, coastal gastronomy, and unhurried hospitality.</p>
+            <div class="flex flex-col gap-1 font-body text-body-md text-warm-ivory/80 pt-2">
+              <span>Mediterranean Coast · Fictional Sanctuary</span>
+              <span>concierge@velorasanctuary.com</span>
+              <span class="tabular-nums">+34 900 000 000</span>
+            </div>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">The Hotel</span>
+            <a href="hotel.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Our Story</a>
+            <a href="dining.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Dining</a>
+            <a href="wellness.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Wellness &amp; Spa</a>
+            <a href="gallery.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Gallery</a>
+            <a href="destination.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Destination</a>
+            <a href="contact.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Private Concierge</a>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">Stay</span>
+            <a href="deluxe-sea-view.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Deluxe Sea View</a>
+            <a href="mediterranean-suite.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Mediterranean Suite</a>
+            <a href="signature-villa.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Signature Villa</a>
+            <a href="experiences.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Experiences</a>
+          </div>
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Seasonal Notes</span>
+            <p class="font-body text-body-md text-warm-ivory/80">Receive quiet dispatches on seasonal openings, culinary residencies, and coastal retreats.</p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+              <input type="email" required placeholder="Your email address" aria-label="Email address for newsletter" class="flex-1 bg-warm-ivory/10 border border-warm-ivory/25 rounded-xs px-4 py-3 font-body text-body-md text-warm-ivory placeholder:text-mediterranean-sand/70 focus:border-mediterranean-sand focus:ring-0">
+              <button type="submit" class="bg-warm-ivory text-charcoal px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-mediterranean-sand transition-colors duration-link-hover whitespace-nowrap">Subscribe</button>
+            </form>
+            <p id="newsletter-feedback" hidden class="font-body text-body-md text-mediterranean-sand">Thank you. You are on the VELORA seasonal list.</p>
+          </div>
+        </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-body text-body-md text-warm-ivory/70">
+          <span>© 2026 VELORA Sanctuary. All rights reserved.</span>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#" data-demo-link="Instagram" class="hover:text-warm-ivory">Instagram</a>
+            <a href="#" data-demo-link="Pinterest" class="hover:text-warm-ivory">Pinterest</a>
+            <a href="#" data-demo-link="Privacy Policy" class="hover:text-warm-ivory">Privacy Policy</a>
+            <a href="#" data-demo-link="Terms &amp; Conditions" class="hover:text-warm-ivory">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  
+
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/destination.js"></script>
+</body></html>

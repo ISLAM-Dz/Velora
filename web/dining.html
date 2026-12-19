@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — OLEA | Dining &amp; Gastronomy</title>
+  <meta name="description" content="OLEA at VELORA: seasonal Mediterranean dining on a limestone terrace above the sea.">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <a href="#top" class="skip-link">Skip to content</a>
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- SHARED NAVIGATION (Internal Page Warm Ivory State) -->
+    <header id="site-header" class="sticky top-0 left-0 right-0 z-50 bg-surface text-on-surface border-b border-outline-variant transition-colors duration-nav-scroll ease-nav-scroll">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase font-normal text-on-surface whitespace-nowrap">
+          VELORA
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="hotel.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">The Hotel</a>
+          <a href="stay.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Stay</a>
+          <a href="experiences.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Experiences</a>
+          <a href="dining.html" aria-current="page" class="font-body text-label-lg uppercase tracking-widest text-primary border-b border-primary pb-1 whitespace-nowrap">Dining</a>
+          <a href="wellness.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Wellness</a>
+          <a href="gallery.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Gallery</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="booking-availability.html" class="hidden sm:inline-flex items-center justify-center bg-primary text-on-primary px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal whitespace-nowrap">
+            Book Your Stay
+          </a>
+
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xs border border-outline-variant text-on-surface transition-colors duration-link-hover hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-md">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between p-6">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-on-surface">VELORA</a>
+        <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 border border-outline-variant text-on-surface rounded-xs">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-lg my-auto py-8">
+        <a href="hotel.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">The Hotel</a>
+        <a href="stay.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Stay</a>
+        <a href="experiences.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Experiences</a>
+        <a href="dining.html" aria-current="page" class="mobile-nav-link font-display text-headline-lg-mobile text-primary border-b border-primary pb-3">Dining</a>
+        <a href="wellness.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Wellness</a>
+        <a href="gallery.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Gallery</a>
+      </nav>
+      <div class="flex flex-col gap-gutter-md pt-4 border-t border-outline-variant">
+        <a href="booking-availability.html" class="mobile-nav-link inline-flex items-center justify-center bg-primary text-on-primary px-6 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest">Book Your Stay</a>
+      </div>
+    </div>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO -->
+      <section class="relative min-h-[560px] lg:min-h-[680px] flex items-end pb-14 lg:pb-20 pt-24 bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/olea-sunset-terrace-xl.webp" srcset="assets/img/olea-sunset-terrace-sm.webp 480w, assets/img/olea-sunset-terrace-md.webp 1000w, assets/img/olea-sunset-terrace-xl.webp 2000w" sizes="100vw" width="2000" height="1500" alt="OLEA outdoor dining terrace overlooking the Mediterranean sea at sunset with candlelight" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" fetchpriority="high">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-[1360px] w-full mx-auto px-6 lg:px-12">
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <span class="font-body text-label-lg uppercase tracking-widest text-white">
+              OLEA · Dining at VELORA
+            </span>
+            <h1 class="font-display text-display-xl-mobile md:text-display-xl text-white text-balance font-normal">
+              A taste of the <em class="italic font-light">Mediterranean.</em>
+            </h1>
+            <p class="font-body text-body-lg text-white max-w-prose text-pretty">
+              Rooted in the rhythm of the seasons. Inspired by the richness of the coast.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#philosophy" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-mediterranean-sand">
+                Discover OLEA
+              </a>
+              <a href="#table-enquiry" class="inline-flex items-center justify-center border border-white text-white px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-white hover:text-charcoal">
+                Enquire About A Table
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. OUR CULINARY PHILOSOPHY -->
+      <section id="philosophy" aria-labelledby="philosophy-heading" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md order-2 lg:order-1">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary">Our Culinary Philosophy</span>
+              <h2 id="philosophy-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Led by the morning catch and the estate kitchen garden.
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                At OLEA, cooking begins with restraint and provenance. Each morning, local line-fishermen bring wild-caught sea bass directly to the kitchen while our gardeners gather sun-warmed heirloom tomatoes, wild fennel, and bitter coastal greens.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+                Dishes are finished simply over fragrant olive wood embers and dressed with cold-pressed olive oil from the surrounding groves—allowing regional Mediterranean ingredients to speak without ornament.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 order-1 lg:order-2">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] lg:aspect-[3/4] max-h-[660px] w-full bg-surface-container group">
+                <img src="assets/img/olea-heirloom-tomatoes-xl.webp" srcset="assets/img/olea-heirloom-tomatoes-sm.webp 480w, assets/img/olea-heirloom-tomatoes-md.webp 1000w, assets/img/olea-heirloom-tomatoes-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Heirloom Mediterranean tomatoes, cold-pressed olive oil, and wild rosemary on an olive wood board" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. THE RESTAURANT -->
+      <section aria-labelledby="restaurant-heading" class="py-section-sm lg:py-section-xl bg-surface-container-low border-y border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12">
+            <div class="max-w-xl">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">The Restaurant</span>
+              <h2 id="restaurant-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Limestone arches indoors, candlelight above the sea.
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-sm text-pretty">
+              Carefully spaced oak tables, handmade stoneware, and an open sea-view terrace that shifts effortlessly from sunlit lunch to candlelit dusk.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg">
+            <div class="md:col-span-7 flex flex-col gap-gutter-sm group">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/olea-vaulted-dining-room-xl.webp" srcset="assets/img/olea-vaulted-dining-room-sm.webp 480w, assets/img/olea-vaulted-dining-room-md.webp 1000w, assets/img/olea-vaulted-dining-room-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="OLEA indoor dining room with vaulted limestone arches and warm oak tables" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <span class="font-body text-body-md text-on-surface-variant">The vaulted limestone dining room · Natural oak &amp; stoneware</span>
+            </div>
+
+            <div class="md:col-span-5 flex flex-col gap-gutter-sm group">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/candlelit-evening-table-xl.webp" srcset="assets/img/candlelit-evening-table-sm.webp 480w, assets/img/candlelit-evening-table-md.webp 1000w, assets/img/candlelit-evening-table-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Candlelit outdoor sea-view dining table at twilight" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <span class="font-body text-body-md text-on-surface-variant">The sea-view terrace · Warm candlelight at dusk</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CULINARY EXPERIENCES -->
+      <section aria-labelledby="culinary-exp-heading" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-start">
+            <!-- Left Visuals -->
+            <div class="lg:col-span-5 grid grid-cols-2 gap-gutter-md">
+              <div class="overflow-hidden rounded-xs aspect-[3/4] bg-surface-container">
+                <img src="assets/img/pergola-lunch-table-xl.webp" srcset="assets/img/pergola-lunch-table-sm.webp 480w, assets/img/pergola-lunch-table-md.webp 1000w, assets/img/pergola-lunch-table-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Sunlit coastal lunch table beneath a stone pergola" class="w-full h-full object-cover" decoding="async" loading="lazy">
+              </div>
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container mt-8">
+                <img src="assets/img/sea-bass-white-wine-xl.webp" srcset="assets/img/sea-bass-white-wine-sm.webp 480w, assets/img/sea-bass-white-wine-md.webp 1000w, assets/img/sea-bass-white-wine-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Wild-caught Mediterranean sea bass roasted over olive wood" class="w-full h-full object-cover" decoding="async" loading="lazy">
+              </div>
+            </div>
+
+            <!-- Right Editorial Concepts -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div>
+                <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">Culinary Moments</span>
+                <h2 id="culinary-exp-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                  Four ways to gather at the table.
+                </h2>
+              </div>
+
+              <div class="divide-y divide-outline-variant border-y border-outline-variant">
+                <div class="py-6 flex flex-col sm:flex-row sm:items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-on-surface">Coastal Lunch</h3>
+                  <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">
+                    Unstructured midday plates beneath the shaded stone pergola—crudo, garden salads, and chilled coastal whites.
+                  </p>
+                </div>
+
+                <div class="py-6 flex flex-col sm:flex-row sm:items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-on-surface">Dinner at Olea</h3>
+                  <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">
+                    An unhurried evening service centered on olive-wood fire cooking, wild-caught fish, and regional cellar pairings.
+                  </p>
+                </div>
+
+                <div class="py-6 flex flex-col sm:flex-row sm:items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-on-surface">Sunset Dining</h3>
+                  <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">
+                    Early-evening tables along the balustrade as amber light softens across the water and lanterns are lit.
+                  </p>
+                </div>
+
+                <div class="py-6 flex flex-col sm:flex-row sm:items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-on-surface">Private Dining</h3>
+                  <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty">
+                    Intimate gatherings in the olive grove or limestone cellar, tailored in conversation with our culinary team.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. SEASONAL MENU PRESENTATION -->
+      <section aria-labelledby="menu-heading" class="py-section-sm lg:py-section-xl bg-surface-container border-y border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-10">
+            <div>
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">Sample Seasonal Menu</span>
+              <h2 id="menu-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">
+                Illustrative Plates of the Season
+              </h2>
+            </div>
+            <div class="flex flex-col items-start md:items-end gap-2">
+              <button id="download-menu-btn" type="button" class="inline-flex items-center gap-gutter-sm border border-primary text-primary px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors duration-link-hover">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+                <span>Download Menu (Sample)</span>
+              </button>
+              <span id="download-menu-note" hidden class="font-body text-body-md text-primary">
+                Sample seasonal menu preview — final dishes follow daily market availability.
+              </span>
+            </div>
+          </div>
+
+          <!-- Category Tabs -->
+          <div role="tablist" aria-label="Menu sections" class="flex flex-wrap gap-gutter-md border-b border-outline mb-10 pb-3">
+            <button type="button" role="tab" aria-selected="true" data-menu-tab="sea" class="menu-tab font-body text-label-lg uppercase tracking-widest text-primary border-b-2 border-primary pb-2">From the Sea</button>
+            <button type="button" role="tab" aria-selected="false" data-menu-tab="garden" class="menu-tab font-body text-label-lg uppercase tracking-widest text-on-surface-variant hover:text-on-surface pb-2">From the Garden</button>
+            <button type="button" role="tab" aria-selected="false" data-menu-tab="signatures" class="menu-tab font-body text-label-lg uppercase tracking-widest text-on-surface-variant hover:text-on-surface pb-2">Mediterranean Signatures</button>
+            <button type="button" role="tab" aria-selected="false" data-menu-tab="desserts" class="menu-tab font-body text-label-lg uppercase tracking-widest text-on-surface-variant hover:text-on-surface pb-2">Desserts</button>
+          </div>
+
+          <!-- Menu Panels -->
+          <div id="menu-panel-sea" class="menu-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Wild-Caught Sea Bass over Olive Wood</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Charred wild fennel, preserved lemon, and cold-pressed estate olive oil.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Coastal Red Prawns Crudo</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Sea salt flakes, blood orange zest, and wild oregano blossom.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Line-Caught Red Mullet</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Saffron shellfish broth, braised coastal greens, and sourdough crouton.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Grilled Mediterranean Octopus</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Warm chickpea purée, smoked paprika oil, and caper leaves.</p>
+            </div>
+          </div>
+
+          <div id="menu-panel-garden" hidden class="menu-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Estate Heirloom Tomatoes</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Pickled green almond, basil oil, and aged sheep&#39;s milk ricotta.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Ember-Roasted Artichokes</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Fresh mint, sea salt, and lemon-thyme emulsion.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Charred Courgette Blossoms</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Herb-whipped goat curd and wildflower honey.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Warm Fig &amp; Bitter Greens</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Toasted pine nuts and aged grape must vinegar.</p>
+            </div>
+          </div>
+
+          <div id="menu-panel-signatures" hidden class="menu-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Saffron Coastal Rice</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Clams, sea herbs, and roasted garlic aioli served in clay.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Slow-Braised Hill Lamb</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Wild rosemary jus, charred shallots, and olive-oil crushed potatoes.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Hand-Rolled Semolina Pasta</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Confit cherry tomatoes, sea urchin butter, and toasted breadcrumbs.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Wood-Fired Flatbread</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Estate cold-pressed olive oil, flaky sea salt, and rosemary.</p>
+            </div>
+          </div>
+
+          <div id="menu-panel-desserts" hidden class="menu-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Olive Oil &amp; Almond Cake</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Poached orchard figs and whipped mascarpone.</p>
+            </div>
+            <div class="border-b border-outline-variant pb-5">
+              <h3 class="font-headline text-title-lg text-on-surface">Lemon Verbena Panna Cotta</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Candied bergamot peel and toasted pistachio.</p>
+            </div>
+          </div>
+
+          <p class="mt-8 font-body text-body-md text-on-surface-variant">
+            Illustrative seasonal menu content · Dishes vary daily according to the morning catch and kitchen garden harvest.
+          </p>
+        </div>
+      </section>
+
+      <!-- 5. TABLE ENQUIRY -->
+      <section id="table-enquiry" aria-labelledby="table-enquiry-heading" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary">Table Enquiry</span>
+              <h2 id="table-enquiry-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Reserve an evening at OLEA.
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+                Whether staying at VELORA or joining us for sunset dinner, share your preferred date and any dietary notes below.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Prototype enquiry interaction · No live restaurant booking is transmitted.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 bg-surface-container-low border border-outline-variant rounded-xs p-6 sm:p-10">
+              <form id="table-enquiry-form" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Date</span>
+                  <input type="date" value="2026-06-15" required class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Preferred Time</span>
+                  <select class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+                    <option>13:00 · Coastal Lunch</option>
+                    <option>19:30 · Sunset Seating</option>
+                    <option selected>20:30 · Dinner at Olea</option>
+                    <option>21:15 · Late Evening</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Number of Guests</span>
+                  <select class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+                    <option>2 Guests</option>
+                    <option>4 Guests</option>
+                    <option>6 Guests</option>
+                    <option>Private Dining (8+)</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Name</span>
+                  <input type="text" required placeholder="Elena Rostova" class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-0">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs sm:col-span-2">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Email</span>
+                  <input type="email" required placeholder="guest@velorasanctuary.com" class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-0">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs sm:col-span-2">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Special Dietary Requirements</span>
+                  <input type="text" placeholder="Vegetarian, shellfish allergy, etc." class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-0">
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs sm:col-span-2">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Additional Notes</span>
+                  <textarea rows="3" placeholder="Terrace preference, celebration, or wine pairing interest..." class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-0"></textarea>
+                </label>
+
+                <div class="sm:col-span-2 pt-2">
+                  <button type="submit" class="inline-flex items-center justify-center bg-primary text-on-primary px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal">
+                    Send Table Enquiry
+                  </button>
+                </div>
+              </form>
+              <p id="table-enquiry-feedback" hidden class="mt-4 pt-4 border-t border-outline-variant font-body text-body-md text-primary">
+                Thank you. Your sample table enquiry has been recorded in this preview (no live reservation was sent).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FINAL SECTION -->
+      <section class="relative min-h-[480px] lg:min-h-[560px] flex items-center justify-center text-center bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/sunset-dining-terrace-xl.webp" srcset="assets/img/sunset-dining-terrace-sm.webp 480w, assets/img/sunset-dining-terrace-md.webp 1000w, assets/img/sunset-dining-terrace-xl.webp 2000w" sizes="100vw" width="2000" height="1125" alt="OLEA restaurant stone terrace at twilight with glowing lanterns overlooking the calm sea" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-2xl mx-auto px-6 flex flex-col items-center gap-gutter-lg">
+          <span class="font-body text-label-lg uppercase tracking-widest text-white">OLEA at VELORA</span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-white text-balance">
+            Every evening deserves its own story.
+          </h2>
+          <a href="#table-enquiry" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-10 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-mediterranean-sand">
+            Enquire About A Table
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-charcoal text-warm-ivory border-t border-warm-ivory/10">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-warm-ivory/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-warm-ivory">VELORA</a>
+            <p class="font-body text-body-md text-mediterranean-sand max-w-sm text-pretty">A five-star Mediterranean sanctuary devoted to architectural calm, coastal gastronomy, and unhurried hospitality.</p>
+            <div class="flex flex-col gap-1 font-body text-body-md text-warm-ivory/80 pt-2">
+              <span>Mediterranean Coast · Fictional Sanctuary</span>
+              <span>concierge@velorasanctuary.com</span>
+              <span class="tabular-nums">+34 900 000 000</span>
+            </div>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">The Hotel</span>
+            <a href="hotel.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Our Story</a>
+            <a href="dining.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Dining</a>
+            <a href="wellness.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Wellness &amp; Spa</a>
+            <a href="gallery.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Gallery</a>
+            <a href="destination.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Destination</a>
+            <a href="contact.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Private Concierge</a>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">Stay</span>
+            <a href="deluxe-sea-view.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Deluxe Sea View</a>
+            <a href="mediterranean-suite.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Mediterranean Suite</a>
+            <a href="signature-villa.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Signature Villa</a>
+            <a href="experiences.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Experiences</a>
+          </div>
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Seasonal Notes</span>
+            <p class="font-body text-body-md text-warm-ivory/80">Receive quiet dispatches on seasonal openings, culinary residencies, and coastal retreats.</p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+              <input type="email" required placeholder="Your email address" aria-label="Email address for newsletter" class="flex-1 bg-warm-ivory/10 border border-warm-ivory/25 rounded-xs px-4 py-3 font-body text-body-md text-warm-ivory placeholder:text-mediterranean-sand/70 focus:border-mediterranean-sand focus:ring-0">
+              <button type="submit" class="bg-warm-ivory text-charcoal px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-mediterranean-sand transition-colors duration-link-hover whitespace-nowrap">Subscribe</button>
+            </form>
+            <p id="newsletter-feedback" hidden class="font-body text-body-md text-mediterranean-sand">Thank you. You are on the VELORA seasonal list.</p>
+          </div>
+        </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-body text-body-md text-warm-ivory/70">
+          <span>© 2026 VELORA Sanctuary. All rights reserved.</span>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#" data-demo-link="Instagram" class="hover:text-warm-ivory">Instagram</a>
+            <a href="#" data-demo-link="Pinterest" class="hover:text-warm-ivory">Pinterest</a>
+            <a href="#" data-demo-link="Privacy Policy" class="hover:text-warm-ivory">Privacy Policy</a>
+            <a href="#" data-demo-link="Terms &amp; Conditions" class="hover:text-warm-ivory">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  
+
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/dining.js"></script>
+</body></html>

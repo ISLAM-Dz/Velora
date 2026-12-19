@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — Booking | Reservation Confirmation</title>
+  <meta name="description" content="Your VELORA reservation request summary. Demonstration booking flow.">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <a href="#top" class="skip-link">Skip to content</a>
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- SIMPLIFIED BOOKING HEADER -->
+    <header class="sticky top-0 left-0 right-0 z-40 bg-surface text-on-surface border-b border-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="inline-flex items-center gap-gutter-sm font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span class="hidden sm:inline">Return to Homepage</span>
+          <span class="sm:hidden">Home</span>
+        </a>
+
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase font-normal text-on-surface whitespace-nowrap">
+          VELORA
+        </a>
+
+        <a href="mailto:concierge@velorasanctuary.com" class="inline-flex items-center gap-gutter-sm font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+          <span class="hidden sm:inline">Concierge</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- THREE-STAGE BOOKING PROGRESS -->
+    <section aria-label="Booking progress" class="bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-4">
+        <ol class="grid grid-cols-3 gap-gutter-sm sm:gap-gutter-lg items-center">
+          <li class="flex items-center gap-gutter-sm border-b border-primary/40 pb-2 text-primary">
+            <span class="font-body text-label-sm uppercase tracking-widest tabular-nums">01</span>
+            <span class="font-body text-label-lg uppercase tracking-widest truncate">Select Your Stay</span>
+          </li>
+          <li class="flex items-center gap-gutter-sm border-b border-primary/40 pb-2 text-primary">
+            <span class="font-body text-label-sm uppercase tracking-widest tabular-nums">02</span>
+            <span class="font-body text-label-lg uppercase tracking-widest truncate">Guest Details</span>
+          </li>
+          <li class="flex items-center gap-gutter-sm border-b-2 border-primary pb-2">
+            <span class="font-body text-label-sm uppercase tracking-widest text-primary tabular-nums">03</span>
+            <span class="font-body text-label-lg uppercase tracking-widest text-on-surface truncate">Confirmation</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. CONFIRMATION HERO -->
+      <section class="relative min-h-[460px] lg:min-h-[540px] flex items-end pb-14 lg:pb-20 pt-20 bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/terraces-lantern-dusk-xl.webp" srcset="assets/img/terraces-lantern-dusk-sm.webp 480w, assets/img/terraces-lantern-dusk-md.webp 1000w, assets/img/terraces-lantern-dusk-xl.webp 2000w" sizes="100vw" width="2000" height="1125" alt="Peaceful VELORA limestone terrace overlooking the Mediterranean sea at dusk" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" fetchpriority="high">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-[1360px] w-full mx-auto px-6 lg:px-12">
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <div class="inline-flex items-center gap-gutter-sm self-start bg-warm-ivory/15 border border-warm-ivory/30 px-4 py-2 rounded-xs">
+              <span class="material-symbols-outlined text-title-md text-warm-ivory" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span class="font-body text-label-sm uppercase tracking-widest text-white">Demonstration Reservation Request</span>
+            </div>
+
+            <span class="font-body text-label-lg uppercase tracking-widest text-white">
+              Your VELORA Journey
+            </span>
+            <h1 class="font-display text-display-xl-mobile md:text-display-xl text-white text-balance font-normal">
+              Your escape is <em class="italic font-light">taking shape.</em>
+            </h1>
+            <p class="font-body text-body-lg text-white max-w-prose text-pretty">
+              Thank you for choosing VELORA. Your reservation request has been received.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. RESERVATION REFERENCE -->
+      <section aria-label="Reservation reference" class="bg-surface-container border-b border-outline-variant py-8 lg:py-10">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <div class="flex flex-col gap-1">
+              <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Reservation Request Number</span>
+              <span id="ref-number" class="font-display text-headline-md text-on-surface tabular-nums">VLR-DEMO-482910</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Request Status</span>
+              <span class="font-body text-body-lg font-medium text-primary">Demonstration Request Received</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Guest Name</span>
+              <span id="ref-guest-name" class="font-body text-body-lg font-medium text-on-surface">Elena Moretti (Demo)</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Selected Accommodation</span>
+              <span id="ref-room-name" class="font-body text-body-lg font-medium text-on-surface">Deluxe Sea View</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. RESERVATION OVERVIEW & 4. NEXT STEPS -->
+      <section id="reservation-overview" aria-labelledby="overview-heading" class="py-section-sm lg:py-section-lg bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12 flex flex-col gap-gutter-xl">
+
+          <!-- Overview Card -->
+          <div id="overview-card" class="bg-surface-container-low border border-outline-variant rounded-xs overflow-hidden transition-colors duration-link-hover">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+              <div class="lg:col-span-5 aspect-[4/3] lg:aspect-auto lg:min-h-[380px] bg-surface-container overflow-hidden">
+                <img id="overview-room-img" src="assets/img/deluxe-bedroom-timber-beams-xl.webp" srcset="assets/img/deluxe-bedroom-timber-beams-sm.webp 480w, assets/img/deluxe-bedroom-timber-beams-md.webp 1000w, assets/img/deluxe-bedroom-timber-beams-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Selected VELORA residence" class="w-full h-full object-cover" decoding="async" loading="lazy">
+              </div>
+
+              <div class="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-gutter-lg">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-outline-variant pb-4 mb-6">
+                    <div>
+                      <span class="font-body text-label-sm uppercase tracking-widest text-primary block mb-1">Reservation Overview</span>
+                      <h2 id="overview-heading" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                        <span id="overview-room-title">Deluxe Sea View</span>
+                      </h2>
+                    </div>
+                    <span id="overview-room-area" class="font-body text-label-lg uppercase tracking-widest text-on-surface-variant tabular-nums">48 m²</span>
+                  </div>
+
+                  <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-gutter-xl gap-y-gutter-md font-body text-body-md">
+                    <div class="flex flex-col gap-0.5 border-b border-outline-variant pb-3">
+                      <dt class="text-label-sm uppercase tracking-widest text-on-surface-variant">Check-in</dt>
+                      <dd id="overview-checkin" class="text-on-surface font-medium tabular-nums">—</dd>
+                    </div>
+                    <div class="flex flex-col gap-0.5 border-b border-outline-variant pb-3">
+                      <dt class="text-label-sm uppercase tracking-widest text-on-surface-variant">Check-out</dt>
+                      <dd id="overview-checkout" class="text-on-surface font-medium tabular-nums">—</dd>
+                    </div>
+                    <div class="flex flex-col gap-0.5 border-b border-outline-variant pb-3">
+                      <dt class="text-label-sm uppercase tracking-widest text-on-surface-variant">Duration</dt>
+                      <dd id="overview-nights" class="text-on-surface font-medium tabular-nums">4 Nights</dd>
+                    </div>
+                    <div class="flex flex-col gap-0.5 border-b border-outline-variant pb-3">
+                      <dt class="text-label-sm uppercase tracking-widest text-on-surface-variant">Party &amp; Rooms</dt>
+                      <dd id="overview-party" class="text-on-surface font-medium tabular-nums">2 Guests · 1 Room</dd>
+                    </div>
+                    <div class="flex flex-col gap-0.5 border-b border-outline-variant pb-3">
+                      <dt class="text-label-sm uppercase tracking-widest text-on-surface-variant">Starting Nightly Rate</dt>
+                      <dd id="overview-nightly" class="text-on-surface font-medium tabular-nums">From €680 / night</dd>
+                    </div>
+                    <div class="flex flex-col gap-0.5 border-b border-outline-variant pb-3">
+                      <dt class="text-label-sm uppercase tracking-widest text-on-surface-variant">Estimated Subtotal</dt>
+                      <dd id="overview-subtotal" class="font-display text-headline-md text-on-surface tabular-nums">€2,720</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs pt-2">
+                  <p id="overview-preferences" class="font-body text-body-md text-on-surface-variant"></p>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                    <strong class="font-medium text-on-surface">Prototype Notice:</strong> This summary reflects a demonstration request using indicative starting rates and excludes unconfirmed local taxes. No live booking or charge has been created.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. YOUR NEXT STEPS -->
+          <div class="pt-4">
+            <div class="mb-8">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">What Happens Next</span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Three calm steps toward your stay.
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+              <article class="bg-surface-container-low border border-outline-variant rounded-xs p-6 lg:p-8 flex flex-col gap-gutter-sm">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary tabular-nums">01 · Received</span>
+                <h3 class="font-display text-headline-md text-on-surface">Your request has been received.</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Your demonstration stay dates, residence preference, and guest notes have been recorded under your reference number.
+                </p>
+              </article>
+
+              <article class="bg-surface-container-low border border-outline-variant rounded-xs p-6 lg:p-8 flex flex-col gap-gutter-sm">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary tabular-nums">02 · Prepared</span>
+                <h3 class="font-display text-headline-md text-on-surface">Reservation details are ready for review.</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  You may review or print your demonstration summary at any time before returning to explore the sanctuary.
+                </p>
+              </article>
+
+              <article class="bg-surface-container-low border border-outline-variant rounded-xs p-6 lg:p-8 flex flex-col gap-gutter-sm">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary tabular-nums">03 · Connected</span>
+                <h3 class="font-display text-headline-md text-on-surface">Confirmation awaits live integration.</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  The hotel team will confirm details once a real booking system is connected to this prototype.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- 5. CONCIERGE ASSISTANCE & 6. FINAL ACTIONS -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch pt-2">
+            <!-- Concierge Assistance -->
+            <div class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-xs p-6 lg:p-8 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary">Concierge Assistance</span>
+                <h2 class="font-display text-headline-md text-on-surface">Personalised arrival support.</h2>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  For private transfers, dining tables at OLEA, or spa scheduling, our concierge team is available via the illustrative project contacts below.
+                </p>
+              </div>
+              <div class="flex flex-col gap-1 pt-4 border-t border-outline-variant font-body text-body-md text-on-surface">
+                <span>concierge@velorasanctuary.com</span>
+                <span class="tabular-nums">+34 900 000 000</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant pt-1">Illustrative Project Placeholders</span>
+              </div>
+            </div>
+
+            <!-- Final Actions -->
+            <div class="lg:col-span-7 bg-surface border border-outline-variant rounded-xs p-6 lg:p-8 flex flex-col justify-between gap-gutter-lg">
+              <div>
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary block mb-1">Continue Exploring</span>
+                <h2 class="font-display text-headline-md text-on-surface">Next steps &amp; summary actions.</h2>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <a href="index.html" class="inline-flex items-center justify-center bg-primary text-on-primary px-6 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-charcoal transition-colors duration-link-hover text-center">
+                  Return to Homepage
+                </a>
+                <a href="experiences.html" class="inline-flex items-center justify-center border border-primary text-primary px-6 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors duration-link-hover text-center">
+                  Explore VELORA Experiences
+                </a>
+                <button id="view-summary-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs border border-outline-variant text-on-surface px-6 py-3.5 rounded-xs font-body text-label-lg uppercase tracking-widest hover:border-primary transition-colors duration-link-hover">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+                  <span>View Your Reservation Summary</span>
+                </button>
+                <button id="print-request-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs border border-outline-variant text-on-surface px-6 py-3.5 rounded-xs font-body text-label-lg uppercase tracking-widest hover:border-primary transition-colors duration-link-hover">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">print</span>
+                  <span>Print Reservation Request</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-charcoal text-warm-ivory border-t border-warm-ivory/10">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-warm-ivory/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-warm-ivory">VELORA</a>
+            <p class="font-body text-body-md text-mediterranean-sand max-w-sm text-pretty">A five-star Mediterranean sanctuary devoted to architectural calm, coastal gastronomy, and unhurried hospitality.</p>
+            <div class="flex flex-col gap-1 font-body text-body-md text-warm-ivory/80 pt-2">
+              <span>Mediterranean Coast · Fictional Sanctuary</span>
+              <span>concierge@velorasanctuary.com</span>
+              <span class="tabular-nums">+34 900 000 000</span>
+            </div>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">The Hotel</span>
+            <a href="hotel.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Our Story</a>
+            <a href="dining.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Dining</a>
+            <a href="wellness.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Wellness &amp; Spa</a>
+            <a href="gallery.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Gallery</a>
+            <a href="destination.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Destination</a>
+            <a href="contact.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Private Concierge</a>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">Stay</span>
+            <a href="deluxe-sea-view.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Deluxe Sea View</a>
+            <a href="mediterranean-suite.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Mediterranean Suite</a>
+            <a href="signature-villa.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Signature Villa</a>
+            <a href="experiences.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Experiences</a>
+          </div>
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Seasonal Notes</span>
+            <p class="font-body text-body-md text-warm-ivory/80">Receive quiet dispatches on seasonal openings, culinary residencies, and coastal retreats.</p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+              <input type="email" required placeholder="Your email address" aria-label="Email address for newsletter" class="flex-1 bg-warm-ivory/10 border border-warm-ivory/25 rounded-xs px-4 py-3 font-body text-body-md text-warm-ivory placeholder:text-mediterranean-sand/70 focus:border-mediterranean-sand focus:ring-0">
+              <button type="submit" class="bg-warm-ivory text-charcoal px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-mediterranean-sand transition-colors duration-link-hover whitespace-nowrap">Subscribe</button>
+            </form>
+            <p id="newsletter-feedback" hidden class="font-body text-body-md text-mediterranean-sand">Thank you. You are on the VELORA seasonal list.</p>
+          </div>
+        </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-body text-body-md text-warm-ivory/70">
+          <span>© 2026 VELORA Sanctuary. All rights reserved.</span>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#" data-demo-link="Instagram" class="hover:text-warm-ivory">Instagram</a>
+            <a href="#" data-demo-link="Pinterest" class="hover:text-warm-ivory">Pinterest</a>
+            <a href="#" data-demo-link="Privacy Policy" class="hover:text-warm-ivory">Privacy Policy</a>
+            <a href="#" data-demo-link="Terms &amp; Conditions" class="hover:text-warm-ivory">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- PRINTABLE REQUEST SUMMARY MODAL -->
+  <div id="print-modal" hidden role="dialog" aria-modal="true" aria-labelledby="print-modal-title" class="fixed inset-0 z-50 bg-charcoal/80 flex items-center justify-center p-4 sm:p-8">
+    <div class="bg-surface text-on-surface border border-outline-variant rounded-xs max-w-xl w-full p-6 sm:p-8 flex flex-col gap-gutter-md max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+        <div>
+          <span class="font-body text-label-sm uppercase tracking-widest text-primary block">VELORA · Demonstration Record</span>
+          <h2 id="print-modal-title" class="font-display text-headline-md text-on-surface">Reservation Request Summary</h2>
+        </div>
+        <button id="print-modal-close" type="button" aria-label="Close summary sheet" class="inline-flex items-center justify-center w-10 h-10 rounded-xs border border-outline-variant text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+
+      <dl id="print-modal-body" class="flex flex-col gap-gutter-sm font-body text-body-md"></dl>
+
+      <div class="bg-surface-container-low border border-outline-variant rounded-xs p-4 font-body text-body-md text-on-surface-variant">
+        Use your browser&#39;s Print command (<span class="font-medium text-on-surface">Ctrl/Cmd + P</span>) to save or print this demonstration request sheet.
+      </div>
+    </div>
+  </div>
+
+  
+
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/booking-confirmation.js"></script>
+</body></html>

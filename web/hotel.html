@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — The Hotel | Our Story</title>
+  <meta name="description" content="The story of VELORA: architecture, materials and a quieter kind of hospitality.">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <a href="#top" class="skip-link">Skip to content</a>
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- SHARED NAVIGATION (Internal Page Warm Ivory State) -->
+    <header id="site-header" class="sticky top-0 left-0 right-0 z-50 bg-surface text-on-surface border-b border-outline-variant transition-colors duration-nav-scroll ease-nav-scroll">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase font-normal text-on-surface whitespace-nowrap">
+          VELORA
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="hotel.html" aria-current="page" class="font-body text-label-lg uppercase tracking-widest text-primary border-b border-primary pb-1 whitespace-nowrap">The Hotel</a>
+          <a href="stay.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Stay</a>
+          <a href="experiences.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Experiences</a>
+          <a href="dining.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Dining</a>
+          <a href="wellness.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Wellness</a>
+          <a href="gallery.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Gallery</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="booking-availability.html" class="hidden sm:inline-flex items-center justify-center bg-primary text-on-primary px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal whitespace-nowrap">
+            Book Your Stay
+          </a>
+
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xs border border-outline-variant text-on-surface transition-colors duration-link-hover hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-md">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between p-6">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-on-surface">VELORA</a>
+        <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 border border-outline-variant text-on-surface rounded-xs">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-lg my-auto py-8">
+        <a href="hotel.html" aria-current="page" class="mobile-nav-link font-display text-headline-lg-mobile text-primary border-b border-primary pb-3">The Hotel</a>
+        <a href="stay.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Stay</a>
+        <a href="experiences.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Experiences</a>
+        <a href="dining.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Dining</a>
+        <a href="wellness.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Wellness</a>
+        <a href="gallery.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Gallery</a>
+      </nav>
+      <div class="flex flex-col gap-gutter-md pt-4 border-t border-outline-variant">
+        <a href="booking-availability.html" class="mobile-nav-link inline-flex items-center justify-center bg-primary text-on-primary px-6 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest">Book Your Stay</a>
+      </div>
+    </div>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO -->
+      <section class="relative min-h-[540px] lg:min-h-[680px] flex items-end pb-14 lg:pb-20 pt-24 bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/pavilions-on-headland-xl.webp" srcset="assets/img/pavilions-on-headland-sm.webp 480w, assets/img/pavilions-on-headland-md.webp 1000w, assets/img/pavilions-on-headland-xl.webp 2000w" sizes="100vw" width="2000" height="1125" alt="VELORA limestone pavilions integrated into a Mediterranean coastal headland with olive groves and turquoise sea" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" fetchpriority="high">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-[1360px] w-full mx-auto px-6 lg:px-12">
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <span class="font-body text-label-lg uppercase tracking-widest text-white">
+              The Story of VELORA
+            </span>
+            <h1 class="font-display text-display-xl-mobile md:text-display-xl text-white text-balance font-normal">
+              A place shaped by the art of <em class="italic font-light">slowing down.</em>
+            </h1>
+            <p class="font-body text-body-lg text-white max-w-prose text-pretty">
+              Inspired by the natural beauty of the Mediterranean, created around the simple luxury of feeling at home.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. THE VELORA PHILOSOPHY -->
+      <section aria-labelledby="philosophy-heading" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md order-2 lg:order-1">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary">Our Philosophy</span>
+              <h2 id="philosophy-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Calm, intentional hospitality rooted in stillness.
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                VELORA was conceived as an antidote to hurried travel. Rather than imposing on the coastline, its low-slung stone buildings follow the natural contours of the headland—creating shaded courtyards, quiet terraces, and private sightlines toward the water.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+                Here, luxury lives in unhurried mornings, generous privacy, and thoughtful design that steps back so the Mediterranean landscape can take the lead.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 order-1 lg:order-2">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] lg:aspect-[3/4] max-h-[680px] w-full bg-surface-container group">
+                <img src="assets/img/arched-colonnade-courtyard-xl.webp" srcset="assets/img/arched-colonnade-courtyard-sm.webp 480w, assets/img/arched-colonnade-courtyard-md.webp 1000w, assets/img/arched-colonnade-courtyard-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Quiet sunlit Mediterranean limestone courtyard with arched colonnade and olive tree shadows" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. A PLACE BETWEEN LAND AND SEA -->
+      <section aria-labelledby="setting-heading" class="py-section-sm lg:py-section-xl bg-surface-container-low border-y border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="overflow-hidden rounded-xs aspect-[16/9] lg:aspect-[21/9] bg-surface-container mb-10 lg:mb-14">
+            <img src="assets/img/hillside-suites-turquoise-bay-xl.webp" srcset="assets/img/hillside-suites-turquoise-bay-sm.webp 480w, assets/img/hillside-suites-turquoise-bay-md.webp 1000w, assets/img/hillside-suites-turquoise-bay-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1125" alt="Mediterranean coastal headland with terraced olive groves, limestone cliffs, sheltered cove, and open sea horizon" class="w-full h-full object-cover" decoding="async" loading="lazy">
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-5">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">The Setting</span>
+              <h2 id="setting-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                A place between land and sea.
+              </h2>
+            </div>
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                Set on a quiet Mediterranean headland framed by terraced olive groves and Aleppo pines, VELORA looks out over a sheltered turquoise cove and an unbroken horizon.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+                Stone paths wind naturally from the hillside gardens down to the water&#39;s edge, connecting fragrant wild rosemary terraces with the calm rhythm of the sea below.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ARCHITECTURE & MATERIALS -->
+      <section aria-labelledby="materials-heading" class="py-section-sm lg:py-section-xl bg-primary text-on-primary">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-14 items-center">
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center">
+              <div class="sm:col-span-6 overflow-hidden rounded-xs aspect-[3/4] bg-charcoal">
+                <img src="assets/img/limestone-still-life-ceramic-xl.webp" srcset="assets/img/limestone-still-life-ceramic-sm.webp 480w, assets/img/limestone-still-life-ceramic-md.webp 1000w, assets/img/limestone-still-life-ceramic-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="1817" height="2272" alt="Honed travertine, limewash plaster, weathered oak, natural linen, and ceramic vessel" class="w-full h-full object-cover" decoding="async" loading="lazy">
+              </div>
+              <div class="sm:col-span-6 overflow-hidden rounded-xs aspect-[4/3] bg-charcoal">
+                <img src="assets/img/pergola-lounge-olive-xl.webp" srcset="assets/img/pergola-lounge-olive-sm.webp 480w, assets/img/pergola-lounge-olive-md.webp 1000w, assets/img/pergola-lounge-olive-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Indoor-outdoor limestone living pavilion with weathered oak ceiling" class="w-full h-full object-cover" decoding="async" loading="lazy">
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <span class="font-body text-label-lg uppercase tracking-widest text-mediterranean-sand">Architecture &amp; Materials</span>
+              <h2 id="materials-heading" class="font-display text-display-lg-mobile md:text-display-lg text-warm-ivory text-balance">
+                Tactile permanence in stone, timber, and linen.
+              </h2>
+              <p class="font-body text-body-lg text-warm-ivory/90 max-w-prose text-pretty">
+                Every threshold at VELORA is built from regional materials chosen to soften with sun and salt air: quarried natural limestone, honed travertine, hand-troweled limewash walls, and weathered oak.
+              </p>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-warm-ivory/20 font-body text-body-md text-mediterranean-sand">
+                <span>Natural limestone</span>
+                <span>Honed travertine</span>
+                <span>Limewash walls</span>
+                <span>Weathered oak</span>
+                <span>Unbleached linen</span>
+                <span>Handcrafted ceramics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. THE ART OF HOSPITALITY -->
+      <section aria-labelledby="hospitality-heading" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+            <div class="lg:col-span-7">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container group">
+                <img src="assets/img/reception-lounge-xl.webp" srcset="assets/img/reception-lounge-sm.webp 480w, assets/img/reception-lounge-md.webp 1000w, assets/img/reception-lounge-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1125" alt="Shaded stone arrival terrace with ceramic tea service and sunlit sea view" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary">The Art of Hospitality</span>
+              <h2 id="hospitality-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Attentive, personal, and quietly present.
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                Hospitality at VELORA is never theatrical. It is felt in the warmth of an unhurried arrival on the stone terrace, the memory of how you take your morning coffee, and a team that anticipates without intruding.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+                From private boat departures to quiet veranda breakfasts, every stay unfolds with the ease of a private Mediterranean home.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. THE VELORA COLLECTION -->
+      <section aria-labelledby="collection-heading" class="py-section-sm lg:py-section-xl bg-surface-container border-y border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12">
+            <div class="max-w-xl">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">The VELORA Collection</span>
+              <h2 id="collection-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Thirty-two limestone suites and private villas.
+              </h2>
+            </div>
+            <a href="stay.html" class="inline-flex items-center justify-center bg-primary text-on-primary px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal whitespace-nowrap">
+              Explore All Residences
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl border-t border-outline pt-10">
+            <a href="deluxe-sea-view.html" class="group flex flex-col gap-gutter-xs border-b border-outline-variant pb-6">
+              <span class="font-body text-label-sm uppercase tracking-widest text-primary tabular-nums">Seafront Room · 48 m²</span>
+              <h3 class="font-headline text-headline-md text-on-surface group-hover:text-primary transition-colors duration-link-hover">Deluxe Sea View</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Sunlit limestone interiors, Belgian linen king bed, and private sea terrace.</p>
+              <span class="font-body text-body-md text-on-surface tabular-nums pt-1">From €680 per night</span>
+            </a>
+
+            <a href="mediterranean-suite.html" class="group flex flex-col gap-gutter-xs border-b border-outline-variant pb-6">
+              <span class="font-body text-label-sm uppercase tracking-widest text-primary tabular-nums">Corner Suite · 74 m²</span>
+              <h3 class="font-headline text-headline-md text-on-surface group-hover:text-primary transition-colors duration-link-hover">Mediterranean Suite</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Separate living salon, deep travertine soaking tub, and wrap-around sea veranda.</p>
+              <span class="font-body text-body-md text-on-surface tabular-nums pt-1">From €1,150 per night</span>
+            </a>
+
+            <a href="signature-villa.html" class="group flex flex-col gap-gutter-xs border-b border-outline-variant pb-6">
+              <span class="font-body text-label-sm uppercase tracking-widest text-primary tabular-nums">Private Residence · 145 m²</span>
+              <h3 class="font-headline text-headline-md text-on-surface group-hover:text-primary transition-colors duration-link-hover">The Signature Villa</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Heated infinity plunge pool, private olive garden, outdoor dining pergola, and dedicated host.</p>
+              <span class="font-body text-body-md text-on-surface tabular-nums pt-1">From €2,400 per night</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. A VISUAL JOURNEY THROUGH VELORA -->
+      <section aria-labelledby="journey-heading" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12">
+            <div>
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">Visual Journey</span>
+              <h2 id="journey-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">Spaces of the Sanctuary</h2>
+            </div>
+            <a href="gallery.html" class="border-b border-on-surface pb-1 font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary hover:border-primary self-start md:self-auto">View Full Gallery</a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+            <button type="button" data-lightbox-src="assets/img/infinity-pool-edge-sea-xl.webp" data-lightbox-caption="Limestone infinity pool overlooking the Mediterranean horizon." class="gallery-trigger md:col-span-6 text-left group overflow-hidden rounded-xs bg-surface-container block w-full">
+              <div class="aspect-[4/3] overflow-hidden">
+                <img src="assets/img/infinity-pool-edge-sea-xl.webp" srcset="assets/img/infinity-pool-edge-sea-sm.webp 480w, assets/img/infinity-pool-edge-sea-md.webp 1000w, assets/img/infinity-pool-edge-sea-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1125" alt="Infinity pool edge in honed limestone overlooking calm sea" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <span class="block mt-3 font-body text-body-md text-on-surface-variant">Infinity Pool &amp; Horizon</span>
+            </button>
+
+            <button type="button" data-lightbox-src="assets/img/courtyard-olive-stone-arch-xl.webp" data-lightbox-caption="Arched limestone courtyard framed by potted olive trees." class="gallery-trigger md:col-span-3 text-left group overflow-hidden rounded-xs bg-surface-container block w-full">
+              <div class="aspect-[3/4] overflow-hidden">
+                <img src="assets/img/courtyard-olive-stone-arch-xl.webp" srcset="assets/img/courtyard-olive-stone-arch-sm.webp 480w, assets/img/courtyard-olive-stone-arch-md.webp 1000w, assets/img/courtyard-olive-stone-arch-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="1817" height="2272" alt="Sunlit limestone courtyard with arched doorway" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <span class="block mt-3 font-body text-body-md text-on-surface-variant">The Arched Cloister</span>
+            </button>
+
+            <button type="button" data-lightbox-src="assets/img/limestone-spiral-stair-xl.webp" data-lightbox-caption="Sculpted travertine stair and afternoon shadows." class="gallery-trigger md:col-span-3 text-left group overflow-hidden rounded-xs bg-surface-container block w-full">
+              <div class="aspect-[3/4] overflow-hidden">
+                <img src="assets/img/limestone-spiral-stair-xl.webp" srcset="assets/img/limestone-spiral-stair-sm.webp 480w, assets/img/limestone-spiral-stair-md.webp 1000w, assets/img/limestone-spiral-stair-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="1752" height="2336" alt="Sculpted travertine stone staircase and limewash wall" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <span class="block mt-3 font-body text-body-md text-on-surface-variant">Travertine &amp; Light</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FINAL INVITATION -->
+      <section class="relative min-h-[500px] lg:min-h-[580px] flex items-center justify-center text-center bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/cliff-suites-golden-hour-xl.webp" srcset="assets/img/cliff-suites-golden-hour-sm.webp 480w, assets/img/cliff-suites-golden-hour-md.webp 1000w, assets/img/cliff-suites-golden-hour-xl.webp 2000w" sizes="100vw" width="2000" height="1125" alt="Golden-hour panoramic view of VELORA limestone terraces lit by lanterns above the calm evening sea" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-3xl mx-auto px-6 flex flex-col items-center gap-gutter-lg">
+          <span class="font-body text-label-lg uppercase tracking-widest text-white">VELORA Sanctuary</span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-white text-balance">
+            Discover what makes VELORA extraordinary.
+          </h2>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-2">
+            <a href="stay.html" class="inline-flex items-center justify-center border border-white text-white px-7 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-white hover:text-charcoal">
+              Explore Our Residences
+            </a>
+            <a href="experiences.html" class="inline-flex items-center justify-center border border-white text-white px-7 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-white hover:text-charcoal">
+              Discover Our Experiences
+            </a>
+            <a href="booking-availability.html" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-mediterranean-sand">
+              Reserve Your Stay
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-charcoal text-warm-ivory border-t border-warm-ivory/10">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-warm-ivory/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-warm-ivory">VELORA</a>
+            <p class="font-body text-body-md text-mediterranean-sand max-w-sm text-pretty">A five-star Mediterranean sanctuary devoted to architectural calm, coastal gastronomy, and unhurried hospitality.</p>
+            <div class="flex flex-col gap-1 font-body text-body-md text-warm-ivory/80 pt-2">
+              <span>Mediterranean Coast · Fictional Sanctuary</span>
+              <span>concierge@velorasanctuary.com</span>
+              <span class="tabular-nums">+34 900 000 000</span>
+            </div>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">The Hotel</span>
+            <a href="hotel.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Our Story</a>
+            <a href="dining.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Dining</a>
+            <a href="wellness.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Wellness &amp; Spa</a>
+            <a href="gallery.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Gallery</a>
+            <a href="destination.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Destination</a>
+            <a href="contact.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Private Concierge</a>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">Stay</span>
+            <a href="deluxe-sea-view.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Deluxe Sea View</a>
+            <a href="mediterranean-suite.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Mediterranean Suite</a>
+            <a href="signature-villa.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Signature Villa</a>
+            <a href="experiences.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Experiences</a>
+          </div>
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Seasonal Notes</span>
+            <p class="font-body text-body-md text-warm-ivory/80">Receive quiet dispatches on seasonal openings, culinary residencies, and coastal retreats.</p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+              <input type="email" required placeholder="Your email address" aria-label="Email address for newsletter" class="flex-1 bg-warm-ivory/10 border border-warm-ivory/25 rounded-xs px-4 py-3 font-body text-body-md text-warm-ivory placeholder:text-mediterranean-sand/70 focus:border-mediterranean-sand focus:ring-0">
+              <button type="submit" class="bg-warm-ivory text-charcoal px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-mediterranean-sand transition-colors duration-link-hover whitespace-nowrap">Subscribe</button>
+            </form>
+            <p id="newsletter-feedback" hidden class="font-body text-body-md text-mediterranean-sand">Thank you. You are on the VELORA seasonal list.</p>
+          </div>
+        </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-body text-body-md text-warm-ivory/70">
+          <span>© 2026 VELORA Sanctuary. All rights reserved.</span>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#" data-demo-link="Instagram" class="hover:text-warm-ivory">Instagram</a>
+            <a href="#" data-demo-link="Pinterest" class="hover:text-warm-ivory">Pinterest</a>
+            <a href="#" data-demo-link="Privacy Policy" class="hover:text-warm-ivory">Privacy Policy</a>
+            <a href="#" data-demo-link="Terms &amp; Conditions" class="hover:text-warm-ivory">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Gallery Lightbox -->
+  <div id="gallery-lightbox" hidden role="dialog" aria-modal="true" aria-label="Gallery lightbox" class="fixed inset-0 z-50 bg-charcoal/95 text-warm-ivory flex flex-col justify-between p-6">
+    <div class="flex items-center justify-between">
+      <span class="font-body text-label-lg uppercase tracking-widest text-mediterranean-sand">VELORA Sanctuary</span>
+      <button id="lightbox-close" type="button" aria-label="Close gallery lightbox" class="w-11 h-11 border border-warm-ivory/30 rounded-xs inline-flex items-center justify-center text-warm-ivory hover:bg-warm-ivory/10">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </div>
+    <div class="flex-1 flex items-center justify-center py-6">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt class="max-h-[75vh] max-w-full object-contain rounded-xs">
+    </div>
+    <p id="lightbox-caption" class="text-center font-body text-body-md text-mediterranean-sand pb-2"></p>
+  </div>
+
+  
+
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/hotel.js"></script>
+</body></html>

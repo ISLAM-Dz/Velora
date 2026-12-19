@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — Visual Journal | Full Gallery</title>
+  <meta name="description" content="The VELORA Visual Journal: a full gallery of architecture, rooms, pools, dining, wellness and coastal experiences.">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <a href="#top" class="skip-link">Skip to content</a>
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- SHARED NAVIGATION (Internal Page Warm Ivory State) -->
+    <header id="site-header" class="sticky top-0 left-0 right-0 z-40 bg-surface text-on-surface border-b border-outline-variant transition-colors duration-nav-scroll ease-nav-scroll">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase font-normal text-on-surface whitespace-nowrap">
+          VELORA
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="hotel.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">The Hotel</a>
+          <a href="stay.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Stay</a>
+          <a href="experiences.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Experiences</a>
+          <a href="dining.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Dining</a>
+          <a href="wellness.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Wellness</a>
+          <a href="gallery.html" aria-current="page" class="font-body text-label-lg uppercase tracking-widest text-primary border-b border-primary pb-1 whitespace-nowrap">Gallery</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="booking-availability.html" class="hidden sm:inline-flex items-center justify-center bg-primary text-on-primary px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal whitespace-nowrap">
+            Book Your Stay
+          </a>
+
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xs border border-outline-variant text-on-surface transition-colors duration-link-hover hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-md">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between p-6">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-on-surface">VELORA</a>
+        <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 border border-outline-variant text-on-surface rounded-xs">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-lg my-auto py-8">
+        <a href="hotel.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">The Hotel</a>
+        <a href="stay.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Stay</a>
+        <a href="experiences.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Experiences</a>
+        <a href="dining.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Dining</a>
+        <a href="wellness.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Wellness</a>
+        <a href="gallery.html" class="mobile-nav-link font-display text-headline-lg-mobile text-primary border-b border-primary pb-3">Gallery</a>
+      </nav>
+      <div class="flex flex-col gap-gutter-md pt-4 border-t border-outline-variant">
+        <a href="booking-availability.html" class="mobile-nav-link inline-flex items-center justify-center bg-primary text-on-primary px-6 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest">Book Your Stay</a>
+      </div>
+    </div>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO: EDITORIAL INTRODUCTORY LAYOUT -->
+      <section aria-labelledby="gallery-hero-heading" class="pt-14 pb-10 lg:pt-20 lg:pb-14 bg-surface border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+            <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary">
+                The VELORA Journal
+              </span>
+              <h1 id="gallery-hero-heading" class="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance font-normal">
+                A collection of <em class="italic font-light">moments.</em>
+              </h1>
+            </div>
+            <div class="lg:col-span-4 flex flex-col gap-gutter-sm lg:pb-2">
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+                Discover VELORA through architecture, atmosphere, and the beauty of Mediterranean living.
+              </p>
+              <span id="gallery-count-label" class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant tabular-nums">
+                24 Archival Plates · All Studies
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. GALLERY CATEGORIES (FILTER NAVIGATION) -->
+      <section aria-label="Gallery categories" class="bg-surface-container-low border-b border-outline-variant sticky top-20 z-30">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-4">
+          <div class="flex items-center gap-gutter-sm overflow-x-auto pb-1 sm:pb-0" role="tablist" aria-label="Filter gallery by category">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" class="gallery-filter-btn bg-primary text-on-primary px-5 py-2.5 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover whitespace-nowrap">
+              All
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="architecture" class="gallery-filter-btn bg-surface text-on-surface border border-outline-variant hover:border-primary px-5 py-2.5 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover whitespace-nowrap">
+              Architecture
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="rooms" class="gallery-filter-btn bg-surface text-on-surface border border-outline-variant hover:border-primary px-5 py-2.5 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover whitespace-nowrap">
+              Rooms &amp; Suites
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="pools" class="gallery-filter-btn bg-surface text-on-surface border border-outline-variant hover:border-primary px-5 py-2.5 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover whitespace-nowrap">
+              Pools &amp; Sea
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="dining" class="gallery-filter-btn bg-surface text-on-surface border border-outline-variant hover:border-primary px-5 py-2.5 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover whitespace-nowrap">
+              Dining
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="wellness" class="gallery-filter-btn bg-surface text-on-surface border border-outline-variant hover:border-primary px-5 py-2.5 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover whitespace-nowrap">
+              Wellness
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="experiences" class="gallery-filter-btn bg-surface text-on-surface border border-outline-variant hover:border-primary px-5 py-2.5 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover whitespace-nowrap">
+              Experiences
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. MAIN PHOTOGRAPHY GALLERY (EDITORIAL MASONRY) -->
+      <section aria-label="Photography gallery" class="py-section-sm lg:py-section-lg bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div id="masonry-grid" class="columns-1 md:columns-2 lg:columns-3 gap-gutter-lg space-y-6">
+
+            <!-- Plate 01: Architecture -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="architecture" data-title="Sunlit limestone facade and olive courtyard at golden hour" data-category-label="Architecture" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[3/4] bg-surface-container">
+                <img src="assets/img/courtyard-olive-stone-arch-xl.webp" srcset="assets/img/courtyard-olive-stone-arch-sm.webp 480w, assets/img/courtyard-olive-stone-arch-md.webp 1000w, assets/img/courtyard-olive-stone-arch-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="1817" height="2272" alt="VELORA exterior limestone facade framed by olive trees in warm afternoon sun" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Limestone Facade &amp; Courtyard</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Architecture</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 02: Pools & Sea -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="pools" data-title="Cliffside infinity pool meeting the Mediterranean horizon" data-category-label="Pools &amp; Sea" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/infinity-pool-cliff-villas-xl.webp" srcset="assets/img/infinity-pool-cliff-villas-sm.webp 480w, assets/img/infinity-pool-cliff-villas-md.webp 1000w, assets/img/infinity-pool-cliff-villas-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1125" alt="Infinity pool overlooking calm turquoise Mediterranean sea" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">The Horizon Infinity Pool</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Pools &amp; Sea</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 03: Rooms & Suites -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="rooms" data-title="Deluxe Sea View interior with natural linen and pale stone" data-category-label="Rooms &amp; Suites" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/5] bg-surface-container">
+                <img src="assets/img/bedroom-beams-arched-door-xl.webp" srcset="assets/img/bedroom-beams-arched-door-sm.webp 480w, assets/img/bedroom-beams-arched-door-md.webp 1000w, assets/img/bedroom-beams-arched-door-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Deluxe Sea View bedroom with Belgian linen and sea-facing doors" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Deluxe Sea View Sanctuary</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Rooms &amp; Suites</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 04: Dining -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="dining" data-title="OLEA coastal terrace set for golden-hour dining" data-category-label="Dining" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[16/10] bg-surface-container">
+                <img src="assets/img/olea-sunset-terrace-xl.webp" srcset="assets/img/olea-sunset-terrace-sm.webp 480w, assets/img/olea-sunset-terrace-md.webp 1000w, assets/img/olea-sunset-terrace-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="OLEA restaurant terrace overlooking the sea at sunset" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">OLEA Sea-View Terrace</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Dining</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 05: Wellness -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="wellness" data-title="Subterranean limestone thermal pool lit by natural daylight" data-category-label="Wellness" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[3/4] bg-surface-container">
+                <img src="assets/img/spa-courtyard-pool-arches-xl.webp" srcset="assets/img/spa-courtyard-pool-arches-sm.webp 480w, assets/img/spa-courtyard-pool-arches-md.webp 1000w, assets/img/spa-courtyard-pool-arches-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1125" alt="Quiet stone thermal pool inside VELORA Spa" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">The Thermal Stone Pool</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Wellness</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 06: Experiences -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="experiences" data-title="Private wooden boat gliding past sunlit limestone cliffs" data-category-label="Experiences" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/boat-along-cliffs-xl.webp" srcset="assets/img/boat-along-cliffs-sm.webp 480w, assets/img/boat-along-cliffs-md.webp 1000w, assets/img/boat-along-cliffs-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Classic wooden boat cruising along the Mediterranean headland" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Morning Boat Excursion</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Experiences</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 07: Architecture -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="architecture" data-title="Curved travertine archways and hand-troweled lime plaster" data-category-label="Architecture" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/5] bg-surface-container">
+                <img src="assets/img/limestone-spiral-stair-xl.webp" srcset="assets/img/limestone-spiral-stair-sm.webp 480w, assets/img/limestone-spiral-stair-md.webp 1000w, assets/img/limestone-spiral-stair-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="1752" height="2336" alt="Minimalist Mediterranean limestone archway in soft morning light" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Travertine Arch &amp; Plaster</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Architecture</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 08: Rooms & Suites -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="rooms" data-title="Mediterranean Suite salon opening to a private coastal veranda" data-category-label="Rooms &amp; Suites" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/living-pavilion-timber-xl.webp" srcset="assets/img/living-pavilion-timber-sm.webp 480w, assets/img/living-pavilion-timber-md.webp 1000w, assets/img/living-pavilion-timber-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Mediterranean Suite living room with warm timber and limestone walls" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Mediterranean Suite Salon</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Rooms &amp; Suites</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 09: Pools & Sea -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="pools" data-title="Sheltered limestone cove with crystal-clear turquoise water" data-category-label="Pools &amp; Sea" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/5] bg-surface-container">
+                <img src="assets/img/secluded-turquoise-cove-xl.webp" srcset="assets/img/secluded-turquoise-cove-sm.webp 480w, assets/img/secluded-turquoise-cove-md.webp 1000w, assets/img/secluded-turquoise-cove-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Secluded Mediterranean cove with clear turquoise water below limestone rocks" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">The Sheltered Cove</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Pools &amp; Sea</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 10: Dining -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="dining" data-title="Line-caught Mediterranean sea bass with wild fennel and citrus olive oil" data-category-label="Dining" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/5] bg-surface-container">
+                <img src="assets/img/sea-bass-terrace-table-xl.webp" srcset="assets/img/sea-bass-terrace-table-sm.webp 480w, assets/img/sea-bass-terrace-table-md.webp 1000w, assets/img/sea-bass-terrace-table-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Plated Mediterranean sea bass dish with herbs and olive oil" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Coastal Harvest Plate</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Dining</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 11: Wellness -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="wellness" data-title="Private treatment suite in honed stone and warm cedar" data-category-label="Wellness" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/spa-treatment-arched-door-xl.webp" srcset="assets/img/spa-treatment-arched-door-sm.webp 480w, assets/img/spa-treatment-arched-door-md.webp 1000w, assets/img/spa-treatment-arched-door-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="VELORA Spa treatment suite with linen table and natural stone" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Cedar &amp; Stone Treatment Suite</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Wellness</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 12: Experiences -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="experiences" data-title="Hillside coastal vineyard bathed in late-afternoon light" data-category-label="Experiences" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[3/4] bg-surface-container">
+                <img src="assets/img/coastal-vineyard-xl.webp" srcset="assets/img/coastal-vineyard-sm.webp 480w, assets/img/coastal-vineyard-md.webp 1000w, assets/img/coastal-vineyard-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Mediterranean hillside vineyard overlooking the sea" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Coastal Vineyard Tasting</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Experiences</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 13: Rooms & Suites -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="rooms" data-title="The Signature Villa with private limestone terrace and plunge pool" data-category-label="Rooms &amp; Suites" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[16/10] bg-surface-container">
+                <img src="assets/img/villa-pool-olive-lounger-xl.webp" srcset="assets/img/villa-pool-olive-lounger-sm.webp 480w, assets/img/villa-pool-olive-lounger-md.webp 1000w, assets/img/villa-pool-olive-lounger-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="The Signature Villa exterior terrace and private pool overlooking the sea" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">The Signature Villa</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Rooms &amp; Suites</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 14: Architecture -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="architecture" data-title="Shaded limestone courtyard framed by ancient olive trees" data-category-label="Architecture" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/arched-loggia-olive-xl.webp" srcset="assets/img/arched-loggia-olive-sm.webp 480w, assets/img/arched-loggia-olive-md.webp 1000w, assets/img/arched-loggia-olive-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Shaded stone courtyard with olive trees at VELORA" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">The Olive Courtyard</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Architecture</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 15: Pools & Sea -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="pools" data-title="Sunlit limestone pool deck with woven linen loungers" data-category-label="Pools &amp; Sea" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/infinity-pool-morning-xl.webp" srcset="assets/img/infinity-pool-morning-sm.webp 480w, assets/img/infinity-pool-morning-md.webp 1000w, assets/img/infinity-pool-morning-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1125" alt="Poolside loungers in warm Mediterranean sunlight" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Poolside Stillness</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Pools &amp; Sea</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 16: Dining -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="dining" data-title="OLEA interior dining room with warm plaster walls and candlelight" data-category-label="Dining" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[3/4] bg-surface-container">
+                <img src="assets/img/olea-vaulted-dining-room-xl.webp" srcset="assets/img/olea-vaulted-dining-room-sm.webp 480w, assets/img/olea-vaulted-dining-room-md.webp 1000w, assets/img/olea-vaulted-dining-room-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="OLEA dining room interior with linen-draped tables" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">OLEA Dining Room</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Dining</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 17: Wellness -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="wellness" data-title="Outdoor botanical soaking terrace surrounded by wild rosemary" data-category-label="Wellness" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/5] bg-surface-container">
+                <img src="assets/img/stone-soaking-tub-herbs-xl.webp" srcset="assets/img/stone-soaking-tub-herbs-sm.webp 480w, assets/img/stone-soaking-tub-herbs-md.webp 1000w, assets/img/stone-soaking-tub-herbs-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Outdoor stone soaking bath surrounded by Mediterranean herbs" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Botanical Soaking Terrace</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Wellness</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 18: Rooms & Suites -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="rooms" data-title="Private sea-facing terrace of the Deluxe Sea View room" data-category-label="Rooms &amp; Suites" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/loggia-chaise-longues-xl.webp" srcset="assets/img/loggia-chaise-longues-sm.webp 480w, assets/img/loggia-chaise-longues-md.webp 1000w, assets/img/loggia-chaise-longues-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Private limestone terrace overlooking the Mediterranean sea" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Sea-Facing Morning Terrace</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Rooms &amp; Suites</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 19: Experiences -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="experiences" data-title="Local artisan ceramics studio in the coastal hills" data-category-label="Experiences" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/ceramic-studio-xl.webp" srcset="assets/img/ceramic-studio-sm.webp 480w, assets/img/ceramic-studio-md.webp 1000w, assets/img/ceramic-studio-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Handmade stoneware vessels in a sunlit Mediterranean ceramics workshop" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Artisan Ceramics Studio</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Experiences</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 20: Architecture -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="architecture" data-title="Hand-cut limestone masonry and oiled oak joinery" data-category-label="Architecture" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[3/4] bg-surface-container">
+                <img src="assets/img/limestone-still-life-ceramic-xl.webp" srcset="assets/img/limestone-still-life-ceramic-sm.webp 480w, assets/img/limestone-still-life-ceramic-md.webp 1000w, assets/img/limestone-still-life-ceramic-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="1817" height="2272" alt="Tactile limestone and timber architectural detail" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Cut Limestone &amp; Timber</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Architecture</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 21: Dining -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="dining" data-title="Seasonal Mediterranean lunch served beneath olive boughs" data-category-label="Dining" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/fig-basket-olive-oil-xl.webp" srcset="assets/img/fig-basket-olive-oil-sm.webp 480w, assets/img/fig-basket-olive-oil-md.webp 1000w, assets/img/fig-basket-olive-oil-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="1817" height="2272" alt="Outdoor Mediterranean lunch table with figs, olive oil, and crusty bread" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Midday Table Under Olives</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Dining</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 22: Pools & Sea -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="pools" data-title="Quiet coastal inlet bathed in clear morning light" data-category-label="Pools &amp; Sea" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[16/10] bg-surface-container">
+                <img src="assets/img/cove-stone-steps-daybeds-xl.webp" srcset="assets/img/cove-stone-steps-daybeds-sm.webp 480w, assets/img/cove-stone-steps-daybeds-md.webp 1000w, assets/img/cove-stone-steps-daybeds-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Calm Mediterranean coastal inlet with stone steps to the sea" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Steps to the Sea</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Pools &amp; Sea</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 23: Rooms & Suites -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="rooms" data-title="Open-air living pavilion of The Signature Villa" data-category-label="Rooms &amp; Suites" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/5] bg-surface-container">
+                <img src="assets/img/villa-living-room-open-xl.webp" srcset="assets/img/villa-living-room-open-sm.webp 480w, assets/img/villa-living-room-open-md.webp 1000w, assets/img/villa-living-room-open-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Signature Villa open-air living room with linen sofas and limestone floors" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Signature Villa Pavilion</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Rooms &amp; Suites</span>
+              </figcaption>
+            </figure>
+
+            <!-- Plate 24: Experiences -->
+            <figure class="gallery-item break-inside-avoid group cursor-pointer" data-category="experiences" data-title="Panoramic Mediterranean coastline and pine-covered headlands" data-category-label="Experiences" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container">
+                <img src="assets/img/coast-aerial-turquoise-bays-xl.webp" srcset="assets/img/coast-aerial-turquoise-bays-sm.webp 480w, assets/img/coast-aerial-turquoise-bays-md.webp 1000w, assets/img/coast-aerial-turquoise-bays-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1125" alt="Panoramic view of Mediterranean cliffs and turquoise bays" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3 flex items-center justify-between gap-gutter-md">
+                <span class="font-display text-title-lg text-on-surface">Headland Panorama</span>
+                <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Experiences</span>
+              </figcaption>
+            </figure>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. VISUAL STORYTELLING SEQUENCE -->
+      <section aria-labelledby="story-sequence-heading" class="py-section-sm lg:py-section-xl bg-surface-container border-y border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end mb-10">
+            <div class="lg:col-span-7">
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">Visual Sequence</span>
+              <h2 id="story-sequence-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                From dawn light to evening stillness.
+              </h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+                A quiet progression through the day at VELORA—morning shade in the gardens, salt air on the headland, and warm candlelight across the terrace.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+            <figure class="sequence-item group cursor-pointer" data-title="Morning — Coastal gardens and olive terraces" data-category-label="Visual Sequence" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/5] bg-surface-container-high">
+                <img src="assets/img/pavilions-on-headland-xl.webp" srcset="assets/img/pavilions-on-headland-sm.webp 480w, assets/img/pavilions-on-headland-md.webp 1000w, assets/img/pavilions-on-headland-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1125" alt="VELORA sanctuary nestled in coastal olive terraces in morning light" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary block mb-1">I. Morning</span>
+                <span class="font-display text-title-lg text-on-surface">Coastal gardens waking in soft light</span>
+              </figcaption>
+            </figure>
+
+            <figure class="sequence-item group cursor-pointer" data-title="Afternoon — Slow hours beside the sea" data-category-label="Visual Sequence" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/5] bg-surface-container-high">
+                <img src="assets/img/village-alley-harbour-xl.webp" srcset="assets/img/village-alley-harbour-sm.webp 480w, assets/img/village-alley-harbour-md.webp 1000w, assets/img/village-alley-harbour-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Unhurried Mediterranean afternoon overlooking the sea" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary block mb-1">II. Afternoon</span>
+                <span class="font-display text-title-lg text-on-surface">Long hours shaped by sea breeze</span>
+              </figcaption>
+            </figure>
+
+            <figure class="sequence-item group cursor-pointer" data-title="Evening — Candlelight along the terrace" data-category-label="Visual Sequence" tabindex="0">
+              <div class="overflow-hidden rounded-xs aspect-[4/5] bg-surface-container-high">
+                <img src="assets/img/candlelit-evening-table-xl.webp" srcset="assets/img/candlelit-evening-table-sm.webp 480w, assets/img/candlelit-evening-table-md.webp 1000w, assets/img/candlelit-evening-table-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Candlelit evening table on the limestone terrace at VELORA" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <figcaption class="pt-3">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary block mb-1">III. Evening</span>
+                <span class="font-display text-title-lg text-on-surface">Candlelight and quiet conversation</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FINAL CTA -->
+      <section aria-labelledby="gallery-cta-heading" class="relative min-h-[460px] lg:min-h-[540px] flex items-center justify-center text-center bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/terraces-lantern-dusk-xl.webp" srcset="assets/img/terraces-lantern-dusk-sm.webp 480w, assets/img/terraces-lantern-dusk-md.webp 1000w, assets/img/terraces-lantern-dusk-xl.webp 2000w" sizes="100vw" width="2000" height="1125" alt="Warm Mediterranean sunset over VELORA limestone terraces and sea" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" fetchpriority="high">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-2xl mx-auto px-6 flex flex-col items-center gap-gutter-lg">
+          <span class="font-body text-label-lg uppercase tracking-widest text-white">The Sanctuary Awaits</span>
+          <h2 id="gallery-cta-heading" class="font-display text-display-lg-mobile md:text-display-lg text-white text-balance">
+            Come and experience it yourself.
+          </h2>
+          <a href="booking-availability.html" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-10 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-mediterranean-sand">
+            Reserve Your Stay
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-charcoal text-warm-ivory border-t border-warm-ivory/10">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-warm-ivory/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-warm-ivory">VELORA</a>
+            <p class="font-body text-body-md text-mediterranean-sand max-w-sm text-pretty">A five-star Mediterranean sanctuary devoted to architectural calm, coastal gastronomy, and unhurried hospitality.</p>
+            <div class="flex flex-col gap-1 font-body text-body-md text-warm-ivory/80 pt-2">
+              <span>Mediterranean Coast · Fictional Sanctuary</span>
+              <span>concierge@velorasanctuary.com</span>
+              <span class="tabular-nums">+34 900 000 000</span>
+            </div>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">The Hotel</span>
+            <a href="hotel.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Our Story</a>
+            <a href="dining.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Dining</a>
+            <a href="wellness.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Wellness &amp; Spa</a>
+            <a href="gallery.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Gallery</a>
+            <a href="destination.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Destination</a>
+            <a href="contact.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Private Concierge</a>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">Stay</span>
+            <a href="deluxe-sea-view.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Deluxe Sea View</a>
+            <a href="mediterranean-suite.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Mediterranean Suite</a>
+            <a href="signature-villa.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Signature Villa</a>
+            <a href="experiences.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Experiences</a>
+          </div>
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Seasonal Notes</span>
+            <p class="font-body text-body-md text-warm-ivory/80">Receive quiet dispatches on seasonal openings, culinary residencies, and coastal retreats.</p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+              <input type="email" required placeholder="Your email address" aria-label="Email address for newsletter" class="flex-1 bg-warm-ivory/10 border border-warm-ivory/25 rounded-xs px-4 py-3 font-body text-body-md text-warm-ivory placeholder:text-mediterranean-sand/70 focus:border-mediterranean-sand focus:ring-0">
+              <button type="submit" class="bg-warm-ivory text-charcoal px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-mediterranean-sand transition-colors duration-link-hover whitespace-nowrap">Subscribe</button>
+            </form>
+            <p id="newsletter-feedback" hidden class="font-body text-body-md text-mediterranean-sand">Thank you. You are on the VELORA seasonal list.</p>
+          </div>
+        </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-body text-body-md text-warm-ivory/70">
+          <span>© 2026 VELORA Sanctuary. All rights reserved.</span>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#" data-demo-link="Instagram" class="hover:text-warm-ivory">Instagram</a>
+            <a href="#" data-demo-link="Pinterest" class="hover:text-warm-ivory">Pinterest</a>
+            <a href="#" data-demo-link="Privacy Policy" class="hover:text-warm-ivory">Privacy Policy</a>
+            <a href="#" data-demo-link="Terms &amp; Conditions" class="hover:text-warm-ivory">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- 3. FULL-SCREEN LIGHTBOX -->
+  <div id="gallery-lightbox" hidden role="dialog" aria-modal="true" aria-label="Full-screen photograph viewer" class="fixed inset-0 z-50 bg-charcoal/95 text-warm-ivory flex flex-col justify-between p-4 sm:p-8">
+    <!-- Top bar -->
+    <div class="flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <span id="lightbox-counter" class="font-body text-label-lg uppercase tracking-widest text-mediterranean-sand tabular-nums">01 / 24</span>
+        <span id="lightbox-category" class="font-body text-label-sm uppercase tracking-widest text-warm-ivory/70 hidden sm:inline">Architecture</span>
+      </div>
+      <button id="lightbox-close" type="button" aria-label="Close full-screen viewer" class="inline-flex items-center justify-center w-11 h-11 rounded-xs border border-warm-ivory/25 text-warm-ivory hover:bg-warm-ivory/10 transition-colors duration-link-hover">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </div>
+
+    <!-- Image stage -->
+    <div class="relative flex-1 flex items-center justify-center my-4 overflow-hidden">
+      <button id="lightbox-prev" type="button" aria-label="Previous photograph" class="hidden sm:inline-flex items-center justify-center w-12 h-12 rounded-xs border border-warm-ivory/25 text-warm-ivory hover:bg-warm-ivory/10 transition-colors duration-link-hover mr-4 shrink-0">
+        <span class="material-symbols-outlined text-title-md">arrow_back</span>
+      </button>
+
+      <div class="flex items-center justify-center max-h-[74vh] max-w-5xl w-full">
+        <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt class="max-h-[74vh] max-w-full object-contain rounded-xs">
+      </div>
+
+      <button id="lightbox-next" type="button" aria-label="Next photograph" class="hidden sm:inline-flex items-center justify-center w-12 h-12 rounded-xs border border-warm-ivory/25 text-warm-ivory hover:bg-warm-ivory/10 transition-colors duration-link-hover ml-4 shrink-0">
+        <span class="material-symbols-outlined text-title-md">arrow_forward</span>
+      </button>
+    </div>
+
+    <!-- Caption & mobile controls -->
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-gutter-md border-t border-warm-ivory/15 pt-4">
+      <p id="lightbox-caption" class="font-display text-title-lg text-warm-ivory text-center sm:text-left"></p>
+      <div class="flex sm:hidden items-center gap-gutter-md">
+        <button id="lightbox-prev-mobile" type="button" aria-label="Previous photograph" class="inline-flex items-center justify-center w-11 h-11 rounded-xs border border-warm-ivory/25 text-warm-ivory">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </button>
+        <button id="lightbox-next-mobile" type="button" aria-label="Next photograph" class="inline-flex items-center justify-center w-11 h-11 rounded-xs border border-warm-ivory/25 text-warm-ivory">
+          <span class="material-symbols-outlined text-title-md">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  
+
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body></html>

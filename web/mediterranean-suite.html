@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — Mediterranean Suite</title>
+  <meta name="description" content="The Mediterranean Suite at VELORA: a 74 m² corner suite with a living salon, travertine soaking tub and wrap-around veranda.">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <a href="#top" class="skip-link">Skip to content</a>
+  <div class="min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- SHARED NAVIGATION (Internal Page Warm Ivory State) -->
+    <header id="site-header" class="sticky top-0 left-0 right-0 z-50 bg-surface text-on-surface border-b border-outline-variant transition-colors duration-nav-scroll ease-nav-scroll">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase font-normal text-on-surface whitespace-nowrap">
+          VELORA
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="hotel.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">The Hotel</a>
+          <a href="stay.html" aria-current="page" class="font-body text-label-lg uppercase tracking-widest text-primary border-b border-primary pb-1 whitespace-nowrap">Stay</a>
+          <a href="experiences.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Experiences</a>
+          <a href="dining.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Dining</a>
+          <a href="wellness.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Wellness</a>
+          <a href="gallery.html" class="font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary transition-colors duration-link-hover whitespace-nowrap">Gallery</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="booking-availability.html?room=mediterranean-suite" class="hidden sm:inline-flex items-center justify-center bg-primary text-on-primary px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal whitespace-nowrap">
+            Book Your Stay
+          </a>
+
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xs border border-outline-variant text-on-surface transition-colors duration-link-hover hover:bg-surface-container">
+            <span class="material-symbols-outlined text-title-md">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between p-6">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+        <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-on-surface">VELORA</a>
+        <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 border border-outline-variant text-on-surface rounded-xs">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-lg my-auto py-8">
+        <a href="hotel.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">The Hotel</a>
+        <a href="stay.html" aria-current="page" class="mobile-nav-link font-display text-headline-lg-mobile text-primary border-b border-primary pb-3">Stay</a>
+        <a href="experiences.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Experiences</a>
+        <a href="dining.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Dining</a>
+        <a href="wellness.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Wellness</a>
+        <a href="gallery.html" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-3">Gallery</a>
+      </nav>
+      <div class="flex flex-col gap-gutter-md pt-4 border-t border-outline-variant">
+        <a href="booking-availability.html?room=mediterranean-suite" class="mobile-nav-link inline-flex items-center justify-center bg-primary text-on-primary px-6 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest">Book Your Stay</a>
+      </div>
+    </div>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. BREADCRUMB NAVIGATION -->
+      <nav aria-label="Breadcrumb" class="bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-3 flex items-center gap-gutter-sm font-body text-label-sm uppercase tracking-widest text-on-surface-variant">
+          <a href="index.html" class="hover:text-primary transition-colors duration-link-hover">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="stay.html" class="hover:text-primary transition-colors duration-link-hover">Stay</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-on-surface">Mediterranean Suite</span>
+        </div>
+      </nav>
+
+      <!-- 2. IMMERSIVE ACCOMMODATION HERO -->
+      <section class="relative min-h-[540px] lg:min-h-[660px] flex items-end pb-14 lg:pb-20 pt-24 bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/suite-salon-veranda-xl.webp" srcset="assets/img/suite-salon-veranda-sm.webp 480w, assets/img/suite-salon-veranda-md.webp 1000w, assets/img/suite-salon-veranda-xl.webp 2000w" sizes="100vw" width="2000" height="1500" alt="Mediterranean Suite living salon with organic linen sofa and arched windows to the wrap-around sea veranda" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" fetchpriority="high">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+
+        <div class="relative z-10 max-w-[1360px] w-full mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+            <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-md font-body text-label-lg uppercase tracking-widest text-white">
+                <span>Corner Suite</span>
+                <span aria-hidden="true">·</span>
+                <span class="tabular-nums">74 m²</span>
+                <span aria-hidden="true">·</span>
+                <span class="tabular-nums">From €1,150 per night</span>
+              </div>
+              <h1 class="font-display text-display-xl-mobile md:text-display-xl text-white text-balance font-normal">
+                Mediterranean Suite
+              </h1>
+              <p class="font-body text-body-lg text-white max-w-prose text-pretty">
+                Organic linen and hand-crafted details. Positioned on the sunlit corners of the sanctuary, offering dual sea exposures and a wrap-around panoramic veranda.
+              </p>
+            </div>
+            <div class="lg:col-span-4 lg:flex lg:justify-end">
+              <a href="booking-availability.html?room=mediterranean-suite" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-mediterranean-sand">
+                Check Availability
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3, 5, 6, 7. EDITORIAL INTRO + FEATURES + THOUGHTFULLY COMPOSED + STICKY BOOKING PANEL -->
+      <section class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-start">
+
+            <!-- Left Editorial Column (7 cols) -->
+            <div class="lg:col-span-7 flex flex-col gap-14">
+
+              <!-- 3. Editorial Introduction -->
+              <div class="flex flex-col gap-gutter-md">
+                <span class="font-body text-label-lg uppercase tracking-widest text-primary">The Corner Sanctuary</span>
+                <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                  Expansive living shaped for slow mornings and sea horizons.
+                </h2>
+                <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+                  Occupying the prized corner wings of VELORA, the Mediterranean Suite separates quiet sleeping quarters from a sunlit living salon. Arched limestone thresholds frame dual views of coastal pines and open water, inviting the sea breeze indoors from dawn until dusk.
+                </p>
+              </div>
+
+              <!-- 5. Room Features & Amenities -->
+              <div class="border-t border-outline-variant pt-10 flex flex-col gap-gutter-lg">
+                <div>
+                  <span class="font-body text-label-sm uppercase tracking-widest text-primary block mb-2">Features &amp; Amenities</span>
+                  <h3 class="font-headline text-headline-md text-on-surface">Designed for lingering</h3>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                  <div class="flex items-start gap-gutter-md border-b border-outline-variant pb-4">
+                    <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">square_foot</span>
+                    <div>
+                      <span class="font-body text-title-md text-on-surface block tabular-nums">74 m²</span>
+                      <span class="font-body text-body-md text-on-surface-variant">Corner suite &amp; wrap-around veranda</span>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-gutter-md border-b border-outline-variant pb-4">
+                    <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">weekend</span>
+                    <div>
+                      <span class="font-body text-title-md text-on-surface block">Separate living salon</span>
+                      <span class="font-body text-body-md text-on-surface-variant">Travertine table &amp; linen seating</span>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-gutter-md border-b border-outline-variant pb-4">
+                    <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">bathtub</span>
+                    <div>
+                      <span class="font-body text-title-md text-on-surface block">Deep travertine soaking tub</span>
+                      <span class="font-body text-body-md text-on-surface-variant">Carved stone beside arched window</span>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-gutter-md border-b border-outline-variant pb-4">
+                    <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">deck</span>
+                    <div>
+                      <span class="font-body text-title-md text-on-surface block">Wrap-around sea veranda</span>
+                      <span class="font-body text-body-md text-on-surface-variant">Dual coastal &amp; garden aspects</span>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-gutter-md border-b border-outline-variant pb-4 sm:col-span-2">
+                    <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">bakery_dining</span>
+                    <div>
+                      <span class="font-body text-title-md text-on-surface block">Private breakfast service</span>
+                      <span class="font-body text-body-md text-on-surface-variant">Served on your veranda at your preferred hour</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 6. A Stay Thoughtfully Composed -->
+              <div class="bg-surface-container-low border border-outline-variant rounded-xs p-8 flex flex-col gap-gutter-md">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary">A Stay Thoughtfully Composed</span>
+                <h3 class="font-headline text-headline-md text-on-surface">Hand-crafted textures &amp; unhurried rhythm</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Regional ceramicists shaped the vessels on the travertine hearth, while soft limewash plaster catches the shifting Mediterranean light throughout the day. Whether soaking in the carved stone tub or taking breakfast on the veranda, the suite feels effortlessly private.
+                </p>
+              </div>
+
+            </div>
+
+            <!-- 7. Sticky Reservation Panel (5 cols) -->
+            <aside aria-label="Reservation panel" class="lg:col-span-5 lg:sticky lg:top-28 bg-surface-container border border-outline-variant rounded-xs p-6 sm:p-8 flex flex-col gap-gutter-lg">
+              <div class="border-b border-outline-variant pb-4 flex items-baseline justify-between gap-gutter-sm">
+                <div>
+                  <span class="font-body text-label-sm uppercase tracking-widest text-primary block">Selected Residence</span>
+                  <span class="font-headline text-headline-md text-on-surface">Mediterranean Suite</span>
+                </div>
+                <span class="font-body text-title-md text-on-surface tabular-nums">From €1,150 / night</span>
+              </div>
+
+              <form id="room-booking-form" action="/booking/availability" method="get" class="flex flex-col gap-gutter-md">
+                <input type="hidden" name="room" value="mediterranean-suite">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Check-In</span>
+                    <input type="date" name="checkin" value="2026-06-14" required class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+                  </label>
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Check-Out</span>
+                    <input type="date" name="checkout" value="2026-06-19" required class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm uppercase tracking-widest text-on-surface-variant">Guests</span>
+                  <select name="guests" class="w-full bg-surface border border-outline-variant rounded-xs px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+                    <option value="1 Guest">1 Guest</option>
+                    <option value="2 Guests" selected>2 Guests</option>
+                    <option value="3 Guests">3 Guests</option>
+                  </select>
+                </label>
+
+                <button type="submit" class="w-full inline-flex items-center justify-center bg-primary text-on-primary px-8 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-charcoal">
+                  Check Availability
+                </button>
+              </form>
+
+              <p class="font-body text-body-md text-on-surface-variant text-center">
+                Proceeds to availability selection for the Mediterranean Suite.
+              </p>
+            </aside>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PHOTOGRAPHY GALLERY -->
+      <section aria-labelledby="suite-gallery-heading" class="py-section-sm lg:py-section-xl bg-surface-container-low border-y border-outline-variant">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12">
+            <div>
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">Inside The Suite</span>
+              <h2 id="suite-gallery-heading" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">Spaces &amp; Details</h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant">Select any photograph to view full screen.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+            <button type="button" data-lightbox-src="assets/img/suite-bedroom-open-doors-xl.webp" data-lightbox-caption="Quiet suite bedroom dressed in unbleached organic linen." class="gallery-trigger md:col-span-5 text-left group overflow-hidden rounded-xs bg-surface-container block w-full">
+              <div class="aspect-[4/3] overflow-hidden">
+                <img src="assets/img/suite-bedroom-open-doors-xl.webp" srcset="assets/img/suite-bedroom-open-doors-sm.webp 480w, assets/img/suite-bedroom-open-doors-md.webp 1000w, assets/img/suite-bedroom-open-doors-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Mediterranean Suite bedroom with limewash walls and arched doorway" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <span class="block mt-3 font-body text-body-md text-on-surface-variant">Suite bedroom</span>
+            </button>
+
+            <button type="button" data-lightbox-src="assets/img/travertine-bath-arched-window-xl.webp" data-lightbox-caption="Deep carved travertine soaking tub overlooking olive trees." class="gallery-trigger md:col-span-3 text-left group overflow-hidden rounded-xs bg-surface-container block w-full">
+              <div class="aspect-[3/4] overflow-hidden">
+                <img src="assets/img/travertine-bath-arched-window-xl.webp" srcset="assets/img/travertine-bath-arched-window-sm.webp 480w, assets/img/travertine-bath-arched-window-md.webp 1000w, assets/img/travertine-bath-arched-window-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Deep carved travertine soaking tub beside an arched window" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <span class="block mt-3 font-body text-body-md text-on-surface-variant">Travertine soaking tub</span>
+            </button>
+
+            <button type="button" data-lightbox-src="assets/img/veranda-breakfast-table-xl.webp" data-lightbox-caption="Wrap-around panoramic veranda set for private morning breakfast." class="gallery-trigger md:col-span-4 text-left group overflow-hidden rounded-xs bg-surface-container block w-full">
+              <div class="aspect-[4/3] overflow-hidden">
+                <img src="assets/img/veranda-breakfast-table-xl.webp" srcset="assets/img/veranda-breakfast-table-sm.webp 480w, assets/img/veranda-breakfast-table-md.webp 1000w, assets/img/veranda-breakfast-table-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Wrap-around limestone veranda with private breakfast table" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </div>
+              <span class="block mt-3 font-body text-body-md text-on-surface-variant">Wrap-around sea veranda</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. EXPLORE OTHER RESIDENCES -->
+      <section aria-labelledby="other-residences" class="py-section-sm lg:py-section-xl bg-surface">
+        <div class="max-w-[1360px] mx-auto px-6 lg:px-12">
+          <div class="flex items-end justify-between gap-gutter-md mb-12">
+            <div>
+              <span class="font-body text-label-lg uppercase tracking-widest text-primary block mb-2">Continue Exploring</span>
+              <h2 id="other-residences" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface">Other Residences</h2>
+            </div>
+            <a href="stay.html" class="hidden sm:inline-flex border-b border-on-surface pb-1 font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary hover:border-primary transition-colors duration-link-hover">View All Residences</a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <article class="flex flex-col gap-gutter-md group">
+              <a href="deluxe-sea-view.html" class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container block">
+                <img src="assets/img/deluxe-bedroom-timber-beams-xl.webp" srcset="assets/img/deluxe-bedroom-timber-beams-sm.webp 480w, assets/img/deluxe-bedroom-timber-beams-md.webp 1000w, assets/img/deluxe-bedroom-timber-beams-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="Deluxe Sea View bedroom and sea balcony" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </a>
+              <div class="flex items-baseline justify-between">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary">Seafront Room · 48 m²</span>
+                <span class="font-body text-body-md text-on-surface tabular-nums">From €680 / night</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface">Deluxe Sea View</h3>
+              <p class="font-body text-body-md text-on-surface-variant">King organic linen bed, walk-in limestone rain shower, and private sea terrace.</p>
+              <a href="deluxe-sea-view.html" class="self-start border-b border-on-surface pb-1 font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary hover:border-primary">Discover This Residence</a>
+            </article>
+
+            <article class="flex flex-col gap-gutter-md group">
+              <a href="signature-villa.html" class="overflow-hidden rounded-xs aspect-[4/3] bg-surface-container block">
+                <img src="assets/img/villa-pool-terrace-xl.webp" srcset="assets/img/villa-pool-terrace-sm.webp 480w, assets/img/villa-pool-terrace-md.webp 1000w, assets/img/villa-pool-terrace-xl.webp 2000w" sizes="(min-width: 1024px) 58vw, 100vw" width="2000" height="1500" alt="The Signature Villa with private plunge pool" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]" decoding="async" loading="lazy">
+              </a>
+              <div class="flex items-baseline justify-between">
+                <span class="font-body text-label-sm uppercase tracking-widest text-primary">Private Residence · 145 m²</span>
+                <span class="font-body text-body-md text-on-surface tabular-nums">From €2,400 / night</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface">The Signature Villa</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Heated infinity plunge pool, private olive garden, outdoor dining pergola, and dedicated host.</p>
+              <a href="signature-villa.html" class="self-start border-b border-on-surface pb-1 font-body text-label-lg uppercase tracking-widest text-on-surface hover:text-primary hover:border-primary">Discover This Residence</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. FINAL CTA -->
+      <section class="relative min-h-[460px] lg:min-h-[540px] flex items-center justify-center text-center bg-charcoal text-white overflow-hidden">
+        <img src="assets/img/sea-terrace-lounge-xl.webp" srcset="assets/img/sea-terrace-lounge-sm.webp 480w, assets/img/sea-terrace-lounge-md.webp 1000w, assets/img/sea-terrace-lounge-xl.webp 2000w" sizes="100vw" width="2000" height="1500" alt="Mediterranean limestone terrace overlooking calm waters at golden hour" class="absolute inset-0 w-full h-full object-cover object-center" decoding="async" loading="lazy">
+        <div class="absolute inset-0 bg-charcoal/65"></div>
+        <div class="relative z-10 max-w-2xl mx-auto px-6 flex flex-col items-center gap-gutter-lg">
+          <span class="font-body text-label-lg uppercase tracking-widest text-white">Mediterranean Suite</span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-white text-balance">Begin Your VELORA Escape.</h2>
+          <a href="booking-availability.html?room=mediterranean-suite" class="inline-flex items-center justify-center bg-warm-ivory text-charcoal px-10 py-4 rounded-xs font-body text-label-lg uppercase tracking-widest transition-colors duration-link-hover hover:bg-mediterranean-sand">
+            Check Availability
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-charcoal text-warm-ivory border-t border-warm-ivory/10">
+      <div class="max-w-[1360px] mx-auto px-6 lg:px-12 py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-12 border-b border-warm-ivory/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="font-display text-headline-md tracking-widest uppercase text-warm-ivory">VELORA</a>
+            <p class="font-body text-body-md text-mediterranean-sand max-w-sm text-pretty">A five-star Mediterranean sanctuary devoted to architectural calm, coastal gastronomy, and unhurried hospitality.</p>
+            <div class="flex flex-col gap-1 font-body text-body-md text-warm-ivory/80 pt-2">
+              <span>Mediterranean Coast · Fictional Sanctuary</span>
+              <span>concierge@velorasanctuary.com</span>
+              <span class="tabular-nums">+34 900 000 000</span>
+            </div>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">The Hotel</span>
+            <a href="hotel.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Our Story</a>
+            <a href="dining.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Dining</a>
+            <a href="wellness.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Wellness &amp; Spa</a>
+            <a href="gallery.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Gallery</a>
+            <a href="destination.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Destination</a>
+            <a href="contact.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Private Concierge</a>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand mb-1">Stay</span>
+            <a href="deluxe-sea-view.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Deluxe Sea View</a>
+            <a href="mediterranean-suite.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Mediterranean Suite</a>
+            <a href="signature-villa.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">The Signature Villa</a>
+            <a href="experiences.html" class="font-body text-body-md text-warm-ivory/85 hover:text-white">Experiences</a>
+          </div>
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span class="font-body text-label-sm uppercase tracking-widest text-mediterranean-sand">Seasonal Notes</span>
+            <p class="font-body text-body-md text-warm-ivory/80">Receive quiet dispatches on seasonal openings, culinary residencies, and coastal retreats.</p>
+            <form id="newsletter-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+              <input type="email" required placeholder="Your email address" aria-label="Email address for newsletter" class="flex-1 bg-warm-ivory/10 border border-warm-ivory/25 rounded-xs px-4 py-3 font-body text-body-md text-warm-ivory placeholder:text-mediterranean-sand/70 focus:border-mediterranean-sand focus:ring-0">
+              <button type="submit" class="bg-warm-ivory text-charcoal px-6 py-3 rounded-xs font-body text-label-lg uppercase tracking-widest hover:bg-mediterranean-sand transition-colors duration-link-hover whitespace-nowrap">Subscribe</button>
+            </form>
+            <p id="newsletter-feedback" hidden class="font-body text-body-md text-mediterranean-sand">Thank you. You are on the VELORA seasonal list.</p>
+          </div>
+        </div>
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md font-body text-body-md text-warm-ivory/70">
+          <span>© 2026 VELORA Sanctuary. All rights reserved.</span>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#" data-demo-link="Instagram" class="hover:text-warm-ivory">Instagram</a>
+            <a href="#" data-demo-link="Pinterest" class="hover:text-warm-ivory">Pinterest</a>
+            <a href="#" data-demo-link="Privacy Policy" class="hover:text-warm-ivory">Privacy Policy</a>
+            <a href="#" data-demo-link="Terms &amp; Conditions" class="hover:text-warm-ivory">Terms &amp; Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Gallery Lightbox -->
+  <div id="gallery-lightbox" hidden role="dialog" aria-modal="true" aria-label="Gallery lightbox" class="fixed inset-0 z-50 bg-charcoal/95 text-warm-ivory flex flex-col justify-between p-6">
+    <div class="flex items-center justify-between">
+      <span class="font-body text-label-lg uppercase tracking-widest text-mediterranean-sand">Mediterranean Suite</span>
+      <button id="lightbox-close" type="button" aria-label="Close gallery lightbox" class="w-11 h-11 border border-warm-ivory/30 rounded-xs inline-flex items-center justify-center text-warm-ivory hover:bg-warm-ivory/10">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </div>
+    <div class="flex-1 flex items-center justify-center py-6">
+      <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt class="max-h-[75vh] max-w-full object-contain rounded-xs">
+    </div>
+    <p id="lightbox-caption" class="text-center font-body text-body-md text-mediterranean-sand pb-2"></p>
+  </div>
+
+  
+
+
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/mediterranean-suite.js"></script>
+</body></html>
